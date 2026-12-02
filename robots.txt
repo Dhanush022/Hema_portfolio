@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Add the live domain and sitemap once hosting is set up:
+# Sitemap: https://www.example.com/sitemap.xml

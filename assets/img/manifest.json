@@ -1,0 +1,1744 @@
+[
+  {
+    "name": "hero-hema",
+    "width": 1600,
+    "height": 2000,
+    "variants": [
+      {
+        "width": 640,
+        "height": 800,
+        "webp": "hero-hema-640.webp",
+        "jpg": "hero-hema-640.jpg",
+        "webp_kb": 53.7,
+        "jpg_kb": 74.5
+      },
+      {
+        "width": 960,
+        "height": 1200,
+        "webp": "hero-hema-960.webp",
+        "jpg": "hero-hema-960.jpg",
+        "webp_kb": 111.4,
+        "jpg_kb": 157.2
+      },
+      {
+        "width": 1280,
+        "height": 1600,
+        "webp": "hero-hema-1280.webp",
+        "jpg": "hero-hema-1280.jpg",
+        "webp_kb": 179.5,
+        "jpg_kb": 263.2
+      },
+      {
+        "width": 1600,
+        "height": 2000,
+        "webp": "hero-hema-1600.webp",
+        "jpg": "hero-hema-1600.jpg",
+        "webp_kb": 250.5,
+        "jpg_kb": 389.8
+      }
+    ],
+    "source": "photos/20230702_192214.jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "name": "about-hema",
+    "width": 960,
+    "height": 1200,
+    "variants": [
+      {
+        "width": 480,
+        "height": 600,
+        "webp": "about-hema-480.webp",
+        "jpg": "about-hema-480.jpg",
+        "webp_kb": 17.8,
+        "jpg_kb": 31.6
+      },
+      {
+        "width": 720,
+        "height": 900,
+        "webp": "about-hema-720.webp",
+        "jpg": "about-hema-720.jpg",
+        "webp_kb": 29.2,
+        "jpg_kb": 59.6
+      },
+      {
+        "width": 960,
+        "height": 1200,
+        "webp": "about-hema-960.webp",
+        "jpg": "about-hema-960.jpg",
+        "webp_kb": 42.3,
+        "jpg_kb": 91.8
+      }
+    ],
+    "source": "photos/IMG-20230909-WA0031.jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "name": "about-warm",
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 320,
+        "height": 320,
+        "webp": "about-warm-320.webp",
+        "jpg": "about-warm-320.jpg",
+        "webp_kb": 19.8,
+        "jpg_kb": 23.9
+      },
+      {
+        "width": 480,
+        "height": 480,
+        "webp": "about-warm-480.webp",
+        "jpg": "about-warm-480.jpg",
+        "webp_kb": 33.9,
+        "jpg_kb": 44.6
+      },
+      {
+        "width": 640,
+        "height": 640,
+        "webp": "about-warm-640.webp",
+        "jpg": "about-warm-640.jpg",
+        "webp_kb": 48.3,
+        "jpg_kb": 68.6
+      }
+    ],
+    "source": "photos/IMG-20230329-WA0012.jpg.jpeg",
+    "aspect": "1:1",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "name": "card-corporate",
+    "width": 800,
+    "height": 1000,
+    "variants": [
+      {
+        "width": 400,
+        "height": 500,
+        "webp": "card-corporate-400.webp",
+        "jpg": "card-corporate-400.jpg",
+        "webp_kb": 24.4,
+        "jpg_kb": 32.3
+      },
+      {
+        "width": 600,
+        "height": 750,
+        "webp": "card-corporate-600.webp",
+        "jpg": "card-corporate-600.jpg",
+        "webp_kb": 80.4,
+        "jpg_kb": 81.8
+      },
+      {
+        "width": 800,
+        "height": 1000,
+        "webp": "card-corporate-800.webp",
+        "jpg": "card-corporate-800.jpg",
+        "webp_kb": 150.8,
+        "jpg_kb": 150.5
+      }
+    ],
+    "source": "photos/DSC_5934.JPG.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "name": "card-weddings",
+    "width": 800,
+    "height": 1000,
+    "variants": [
+      {
+        "width": 400,
+        "height": 500,
+        "webp": "card-weddings-400.webp",
+        "jpg": "card-weddings-400.jpg",
+        "webp_kb": 17.4,
+        "jpg_kb": 26.5
+      },
+      {
+        "width": 600,
+        "height": 750,
+        "webp": "card-weddings-600.webp",
+        "jpg": "card-weddings-600.jpg",
+        "webp_kb": 33.2,
+        "jpg_kb": 53.6
+      },
+      {
+        "width": 800,
+        "height": 1000,
+        "webp": "card-weddings-800.webp",
+        "jpg": "card-weddings-800.jpg",
+        "webp_kb": 49.1,
+        "jpg_kb": 84.9
+      }
+    ],
+    "source": "photos/IMG_20231225_143905_209.jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.0
+    ]
+  },
+  {
+    "name": "card-public",
+    "width": 800,
+    "height": 1000,
+    "variants": [
+      {
+        "width": 400,
+        "height": 500,
+        "webp": "card-public-400.webp",
+        "jpg": "card-public-400.jpg",
+        "webp_kb": 34.6,
+        "jpg_kb": 42.8
+      },
+      {
+        "width": 600,
+        "height": 750,
+        "webp": "card-public-600.webp",
+        "jpg": "card-public-600.jpg",
+        "webp_kb": 58.1,
+        "jpg_kb": 79.4
+      },
+      {
+        "width": 800,
+        "height": 1000,
+        "webp": "card-public-800.webp",
+        "jpg": "card-public-800.jpg",
+        "webp_kb": 82.1,
+        "jpg_kb": 120.8
+      }
+    ],
+    "source": "photos/IMG-20231227-WA0003.jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "name": "card-live",
+    "width": 800,
+    "height": 1000,
+    "variants": [
+      {
+        "width": 400,
+        "height": 500,
+        "webp": "card-live-400.webp",
+        "jpg": "card-live-400.jpg",
+        "webp_kb": 32.7,
+        "jpg_kb": 40.4
+      },
+      {
+        "width": 600,
+        "height": 750,
+        "webp": "card-live-600.webp",
+        "jpg": "card-live-600.jpg",
+        "webp_kb": 63.9,
+        "jpg_kb": 80.5
+      },
+      {
+        "width": 800,
+        "height": 1000,
+        "webp": "card-live-800.webp",
+        "jpg": "card-live-800.jpg",
+        "webp_kb": 101.8,
+        "jpg_kb": 131.9
+      }
+    ],
+    "source": "photos/20230923_205530.jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "name": "card-launches",
+    "width": 800,
+    "height": 1000,
+    "variants": [
+      {
+        "width": 400,
+        "height": 500,
+        "webp": "card-launches-400.webp",
+        "jpg": "card-launches-400.jpg",
+        "webp_kb": 44.1,
+        "jpg_kb": 48.4
+      },
+      {
+        "width": 600,
+        "height": 750,
+        "webp": "card-launches-600.webp",
+        "jpg": "card-launches-600.jpg",
+        "webp_kb": 92.2,
+        "jpg_kb": 102.8
+      },
+      {
+        "width": 800,
+        "height": 1000,
+        "webp": "card-launches-800.webp",
+        "jpg": "card-launches-800.jpg",
+        "webp_kb": 156.1,
+        "jpg_kb": 175.9
+      }
+    ],
+    "source": "photos/20231217_172539.jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  },
+  {
+    "name": "card-private",
+    "width": 800,
+    "height": 1000,
+    "variants": [
+      {
+        "width": 400,
+        "height": 500,
+        "webp": "card-private-400.webp",
+        "jpg": "card-private-400.jpg",
+        "webp_kb": 50.7,
+        "jpg_kb": 54.5
+      },
+      {
+        "width": 600,
+        "height": 750,
+        "webp": "card-private-600.webp",
+        "jpg": "card-private-600.jpg",
+        "webp_kb": 93.5,
+        "jpg_kb": 106.4
+      },
+      {
+        "width": 800,
+        "height": 1000,
+        "webp": "card-private-800.webp",
+        "jpg": "card-private-800.jpg",
+        "webp_kb": 137.5,
+        "jpg_kb": 166.1
+      }
+    ],
+    "source": "photos/IMG-20231018-WA0028.jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.55,
+      0.5
+    ]
+  },
+  {
+    "name": "gallery-crowd",
+    "width": 6016,
+    "height": 4016,
+    "variants": [
+      {
+        "width": 400,
+        "height": 267,
+        "webp": "gallery-crowd-400.webp",
+        "jpg": "gallery-crowd-400.jpg",
+        "webp_kb": 27.7,
+        "jpg_kb": 29.5
+      },
+      {
+        "width": 700,
+        "height": 467,
+        "webp": "gallery-crowd-700.webp",
+        "jpg": "gallery-crowd-700.jpg",
+        "webp_kb": 64.0,
+        "jpg_kb": 75.1
+      },
+      {
+        "width": 1000,
+        "height": 668,
+        "webp": "gallery-crowd-1000.webp",
+        "jpg": "gallery-crowd-1000.jpg",
+        "webp_kb": 106.1,
+        "jpg_kb": 131.0
+      }
+    ],
+    "source": "photos/CDS_8477.jpg.jpeg",
+    "aspect": "natural",
+    "focus": null
+  },
+  {
+    "name": "gallery-festival-cheer",
+    "width": 790,
+    "height": 593,
+    "variants": [
+      {
+        "width": 400,
+        "height": 300,
+        "webp": "gallery-festival-cheer-400.webp",
+        "jpg": "gallery-festival-cheer-400.jpg",
+        "webp_kb": 16.6,
+        "jpg_kb": 22.7
+      },
+      {
+        "width": 700,
+        "height": 525,
+        "webp": "gallery-festival-cheer-700.webp",
+        "jpg": "gallery-festival-cheer-700.jpg",
+        "webp_kb": 31.4,
+        "jpg_kb": 50.7
+      },
+      {
+        "width": 790,
+        "height": 593,
+        "webp": "gallery-festival-cheer-790.webp",
+        "jpg": "gallery-festival-cheer-790.jpg",
+        "webp_kb": 36.0,
+        "jpg_kb": 60.5
+      }
+    ],
+    "source": "photos/IMG-20231227-WA0007.jpg.jpeg",
+    "aspect": "natural",
+    "focus": null
+  },
+  {
+    "name": "gallery-award-group",
+    "width": 4528,
+    "height": 3016,
+    "variants": [
+      {
+        "width": 400,
+        "height": 266,
+        "webp": "gallery-award-group-400.webp",
+        "jpg": "gallery-award-group-400.jpg",
+        "webp_kb": 20.8,
+        "jpg_kb": 25.2
+      },
+      {
+        "width": 700,
+        "height": 466,
+        "webp": "gallery-award-group-700.webp",
+        "jpg": "gallery-award-group-700.jpg",
+        "webp_kb": 51.4,
+        "jpg_kb": 65.2
+      },
+      {
+        "width": 1000,
+        "height": 666,
+        "webp": "gallery-award-group-1000.webp",
+        "jpg": "gallery-award-group-1000.jpg",
+        "webp_kb": 100.0,
+        "jpg_kb": 125.7
+      }
+    ],
+    "source": "photos/DSC_6188.JPG.jpeg",
+    "aspect": "natural",
+    "focus": null
+  },
+  {
+    "name": "gallery-birthday",
+    "width": 1280,
+    "height": 1280,
+    "variants": [
+      {
+        "width": 400,
+        "height": 400,
+        "webp": "gallery-birthday-400.webp",
+        "jpg": "gallery-birthday-400.jpg",
+        "webp_kb": 42.3,
+        "jpg_kb": 45.0
+      },
+      {
+        "width": 700,
+        "height": 700,
+        "webp": "gallery-birthday-700.webp",
+        "jpg": "gallery-birthday-700.jpg",
+        "webp_kb": 105.9,
+        "jpg_kb": 118.5
+      },
+      {
+        "width": 1000,
+        "height": 1000,
+        "webp": "gallery-birthday-1000.webp",
+        "jpg": "gallery-birthday-1000.jpg",
+        "webp_kb": 170.6,
+        "jpg_kb": 206.0
+      }
+    ],
+    "source": "photos/IMG-20231018-WA0028.jpg.jpeg",
+    "aspect": "natural",
+    "focus": null
+  },
+  {
+    "name": "gallery-corporate-annual",
+    "width": 1000,
+    "height": 1250,
+    "variants": [
+      {
+        "width": 400,
+        "height": 500,
+        "webp": "gallery-corporate-annual-400.webp",
+        "jpg": "gallery-corporate-annual-400.jpg",
+        "webp_kb": 25.0,
+        "jpg_kb": 34.2
+      },
+      {
+        "width": 700,
+        "height": 875,
+        "webp": "gallery-corporate-annual-700.webp",
+        "jpg": "gallery-corporate-annual-700.jpg",
+        "webp_kb": 72.0,
+        "jpg_kb": 96.8
+      },
+      {
+        "width": 1000,
+        "height": 1250,
+        "webp": "gallery-corporate-annual-1000.webp",
+        "jpg": "gallery-corporate-annual-1000.jpg",
+        "webp_kb": 133.3,
+        "jpg_kb": 186.7
+      }
+    ],
+    "source": "photos/20230702_213626.jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  },
+  {
+    "name": "gallery-stage-interview",
+    "width": 1280,
+    "height": 853,
+    "variants": [
+      {
+        "width": 400,
+        "height": 267,
+        "webp": "gallery-stage-interview-400.webp",
+        "jpg": "gallery-stage-interview-400.jpg",
+        "webp_kb": 15.7,
+        "jpg_kb": 20.3
+      },
+      {
+        "width": 700,
+        "height": 466,
+        "webp": "gallery-stage-interview-700.webp",
+        "jpg": "gallery-stage-interview-700.jpg",
+        "webp_kb": 37.5,
+        "jpg_kb": 50.2
+      },
+      {
+        "width": 1000,
+        "height": 666,
+        "webp": "gallery-stage-interview-1000.webp",
+        "jpg": "gallery-stage-interview-1000.jpg",
+        "webp_kb": 65.4,
+        "jpg_kb": 91.8
+      }
+    ],
+    "source": "photos/IMG-20231028-WA0014.jpg.jpeg",
+    "aspect": "natural",
+    "focus": null
+  },
+  {
+    "name": "gallery-conference",
+    "width": 1000,
+    "height": 1250,
+    "variants": [
+      {
+        "width": 400,
+        "height": 500,
+        "webp": "gallery-conference-400.webp",
+        "jpg": "gallery-conference-400.jpg",
+        "webp_kb": 22.2,
+        "jpg_kb": 32.6
+      },
+      {
+        "width": 700,
+        "height": 875,
+        "webp": "gallery-conference-700.webp",
+        "jpg": "gallery-conference-700.jpg",
+        "webp_kb": 48.8,
+        "jpg_kb": 81.0
+      },
+      {
+        "width": 1000,
+        "height": 1250,
+        "webp": "gallery-conference-1000.webp",
+        "jpg": "gallery-conference-1000.jpg",
+        "webp_kb": 78.8,
+        "jpg_kb": 141.5
+      }
+    ],
+    "source": "photos/20230922_203418.jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "name": "gallery-anniversary",
+    "width": 1000,
+    "height": 1250,
+    "variants": [
+      {
+        "width": 400,
+        "height": 500,
+        "webp": "gallery-anniversary-400.webp",
+        "jpg": "gallery-anniversary-400.jpg",
+        "webp_kb": 25.2,
+        "jpg_kb": 34.7
+      },
+      {
+        "width": 700,
+        "height": 875,
+        "webp": "gallery-anniversary-700.webp",
+        "jpg": "gallery-anniversary-700.jpg",
+        "webp_kb": 58.8,
+        "jpg_kb": 87.2
+      },
+      {
+        "width": 1000,
+        "height": 1250,
+        "webp": "gallery-anniversary-1000.webp",
+        "jpg": "gallery-anniversary-1000.jpg",
+        "webp_kb": 104.5,
+        "jpg_kb": 157.9
+      }
+    ],
+    "source": "photos/20231022_193317.jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "name": "gallery-corporate-stage",
+    "width": 1280,
+    "height": 853,
+    "variants": [
+      {
+        "width": 400,
+        "height": 267,
+        "webp": "gallery-corporate-stage-400.webp",
+        "jpg": "gallery-corporate-stage-400.jpg",
+        "webp_kb": 28.6,
+        "jpg_kb": 31.0
+      },
+      {
+        "width": 700,
+        "height": 466,
+        "webp": "gallery-corporate-stage-700.webp",
+        "jpg": "gallery-corporate-stage-700.jpg",
+        "webp_kb": 68.5,
+        "jpg_kb": 78.8
+      },
+      {
+        "width": 1000,
+        "height": 666,
+        "webp": "gallery-corporate-stage-1000.webp",
+        "jpg": "gallery-corporate-stage-1000.jpg",
+        "webp_kb": 110.9,
+        "jpg_kb": 138.5
+      }
+    ],
+    "source": "photos/IMG-20231028-WA0012.jpg.jpeg",
+    "aspect": "natural",
+    "focus": null
+  },
+  {
+    "name": "gallery-red-carpet",
+    "width": 1000,
+    "height": 1250,
+    "variants": [
+      {
+        "width": 400,
+        "height": 500,
+        "webp": "gallery-red-carpet-400.webp",
+        "jpg": "gallery-red-carpet-400.jpg",
+        "webp_kb": 61.8,
+        "jpg_kb": 63.6
+      },
+      {
+        "width": 700,
+        "height": 875,
+        "webp": "gallery-red-carpet-700.webp",
+        "jpg": "gallery-red-carpet-700.jpg",
+        "webp_kb": 191.4,
+        "jpg_kb": 194.4
+      },
+      {
+        "width": 1000,
+        "height": 1250,
+        "webp": "gallery-red-carpet-1000.webp",
+        "jpg": "gallery-red-carpet-1000.jpg",
+        "webp_kb": 379.1,
+        "jpg_kb": 390.9
+      }
+    ],
+    "source": "photos/20231217_172501.jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "name": "gallery-store-crowd",
+    "width": 1000,
+    "height": 667,
+    "variants": [
+      {
+        "width": 400,
+        "height": 267,
+        "webp": "gallery-store-crowd-400.webp",
+        "jpg": "gallery-store-crowd-400.jpg",
+        "webp_kb": 17.0,
+        "jpg_kb": 21.8
+      },
+      {
+        "width": 700,
+        "height": 467,
+        "webp": "gallery-store-crowd-700.webp",
+        "jpg": "gallery-store-crowd-700.jpg",
+        "webp_kb": 37.8,
+        "jpg_kb": 52.8
+      },
+      {
+        "width": 1000,
+        "height": 667,
+        "webp": "gallery-store-crowd-1000.webp",
+        "jpg": "gallery-store-crowd-1000.jpg",
+        "webp_kb": 59.5,
+        "jpg_kb": 89.8
+      }
+    ],
+    "source": "photos/IMG20230410162743.jpg.jpeg",
+    "aspect": "3:2",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "name": "gallery-store-launch",
+    "width": 3840,
+    "height": 2160,
+    "variants": [
+      {
+        "width": 400,
+        "height": 225,
+        "webp": "gallery-store-launch-400.webp",
+        "jpg": "gallery-store-launch-400.jpg",
+        "webp_kb": 15.3,
+        "jpg_kb": 19.1
+      },
+      {
+        "width": 700,
+        "height": 394,
+        "webp": "gallery-store-launch-700.webp",
+        "jpg": "gallery-store-launch-700.jpg",
+        "webp_kb": 38.2,
+        "jpg_kb": 49.9
+      },
+      {
+        "width": 1000,
+        "height": 562,
+        "webp": "gallery-store-launch-1000.webp",
+        "jpg": "gallery-store-launch-1000.jpg",
+        "webp_kb": 69.7,
+        "jpg_kb": 93.5
+      }
+    ],
+    "source": "photos/IMG_20230410_154308.jpg.jpeg",
+    "aspect": "natural",
+    "focus": null
+  },
+  {
+    "name": "gallery-reception",
+    "width": 1000,
+    "height": 1250,
+    "variants": [
+      {
+        "width": 400,
+        "height": 500,
+        "webp": "gallery-reception-400.webp",
+        "jpg": "gallery-reception-400.jpg",
+        "webp_kb": 18.4,
+        "jpg_kb": 27.8
+      },
+      {
+        "width": 700,
+        "height": 875,
+        "webp": "gallery-reception-700.webp",
+        "jpg": "gallery-reception-700.jpg",
+        "webp_kb": 59.7,
+        "jpg_kb": 82.7
+      },
+      {
+        "width": 1000,
+        "height": 1250,
+        "webp": "gallery-reception-1000.webp",
+        "jpg": "gallery-reception-1000.jpg",
+        "webp_kb": 119.3,
+        "jpg_kb": 163.7
+      }
+    ],
+    "source": "photos/20231212_202614(0).jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.05
+    ]
+  },
+  {
+    "name": "gallery-celebration-stage",
+    "width": 1000,
+    "height": 1250,
+    "variants": [
+      {
+        "width": 400,
+        "height": 500,
+        "webp": "gallery-celebration-stage-400.webp",
+        "jpg": "gallery-celebration-stage-400.jpg",
+        "webp_kb": 35.2,
+        "jpg_kb": 42.5
+      },
+      {
+        "width": 700,
+        "height": 875,
+        "webp": "gallery-celebration-stage-700.webp",
+        "jpg": "gallery-celebration-stage-700.jpg",
+        "webp_kb": 86.0,
+        "jpg_kb": 111.0
+      },
+      {
+        "width": 1000,
+        "height": 1250,
+        "webp": "gallery-celebration-stage-1000.webp",
+        "jpg": "gallery-celebration-stage-1000.jpg",
+        "webp_kb": 146.8,
+        "jpg_kb": 203.7
+      }
+    ],
+    "source": "photos/20240121_175857.jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.18
+    ]
+  },
+  {
+    "name": "gallery-naming",
+    "width": 1280,
+    "height": 1280,
+    "variants": [
+      {
+        "width": 400,
+        "height": 400,
+        "webp": "gallery-naming-400.webp",
+        "jpg": "gallery-naming-400.jpg",
+        "webp_kb": 28.7,
+        "jpg_kb": 34.5
+      },
+      {
+        "width": 700,
+        "height": 700,
+        "webp": "gallery-naming-700.webp",
+        "jpg": "gallery-naming-700.jpg",
+        "webp_kb": 62.2,
+        "jpg_kb": 83.6
+      },
+      {
+        "width": 1000,
+        "height": 1000,
+        "webp": "gallery-naming-1000.webp",
+        "jpg": "gallery-naming-1000.jpg",
+        "webp_kb": 97.4,
+        "jpg_kb": 143.1
+      }
+    ],
+    "source": "photos/IMG-20231018-WA0026.jpg.jpeg",
+    "aspect": "natural",
+    "focus": null
+  },
+  {
+    "name": "gallery-kids",
+    "width": 1000,
+    "height": 1250,
+    "variants": [
+      {
+        "width": 400,
+        "height": 500,
+        "webp": "gallery-kids-400.webp",
+        "jpg": "gallery-kids-400.jpg",
+        "webp_kb": 39.3,
+        "jpg_kb": 46.2
+      },
+      {
+        "width": 700,
+        "height": 875,
+        "webp": "gallery-kids-700.webp",
+        "jpg": "gallery-kids-700.jpg",
+        "webp_kb": 101.9,
+        "jpg_kb": 124.7
+      },
+      {
+        "width": 1000,
+        "height": 1250,
+        "webp": "gallery-kids-1000.webp",
+        "jpg": "gallery-kids-1000.jpg",
+        "webp_kb": 172.6,
+        "jpg_kb": 227.2
+      }
+    ],
+    "source": "photos/20240121_172741.jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "name": "gallery-ganesh",
+    "width": 4000,
+    "height": 1868,
+    "variants": [
+      {
+        "width": 400,
+        "height": 187,
+        "webp": "gallery-ganesh-400.webp",
+        "jpg": "gallery-ganesh-400.jpg",
+        "webp_kb": 21.6,
+        "jpg_kb": 22.9
+      },
+      {
+        "width": 700,
+        "height": 327,
+        "webp": "gallery-ganesh-700.webp",
+        "jpg": "gallery-ganesh-700.jpg",
+        "webp_kb": 57.0,
+        "jpg_kb": 62.1
+      },
+      {
+        "width": 1000,
+        "height": 467,
+        "webp": "gallery-ganesh-1000.webp",
+        "jpg": "gallery-ganesh-1000.jpg",
+        "webp_kb": 106.9,
+        "jpg_kb": 118.6
+      }
+    ],
+    "source": "photos/20230923_200337.jpg.jpeg",
+    "aspect": "natural",
+    "focus": null
+  },
+  {
+    "name": "gallery-avarebele",
+    "width": 1000,
+    "height": 1250,
+    "variants": [
+      {
+        "width": 400,
+        "height": 500,
+        "webp": "gallery-avarebele-400.webp",
+        "jpg": "gallery-avarebele-400.jpg",
+        "webp_kb": 33.4,
+        "jpg_kb": 43.6
+      },
+      {
+        "width": 700,
+        "height": 875,
+        "webp": "gallery-avarebele-700.webp",
+        "jpg": "gallery-avarebele-700.jpg",
+        "webp_kb": 81.4,
+        "jpg_kb": 110.5
+      },
+      {
+        "width": 1000,
+        "height": 1250,
+        "webp": "gallery-avarebele-1000.webp",
+        "jpg": "gallery-avarebele-1000.jpg",
+        "webp_kb": 142.3,
+        "jpg_kb": 201.0
+      }
+    ],
+    "source": "photos/IMG20240218201419.jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.3
+    ]
+  },
+  {
+    "name": "gallery-festival-portrait",
+    "width": 1066,
+    "height": 1600,
+    "variants": [
+      {
+        "width": 400,
+        "height": 600,
+        "webp": "gallery-festival-portrait-400.webp",
+        "jpg": "gallery-festival-portrait-400.jpg",
+        "webp_kb": 41.0,
+        "jpg_kb": 50.2
+      },
+      {
+        "width": 700,
+        "height": 1051,
+        "webp": "gallery-festival-portrait-700.webp",
+        "jpg": "gallery-festival-portrait-700.jpg",
+        "webp_kb": 81.1,
+        "jpg_kb": 117.6
+      },
+      {
+        "width": 1000,
+        "height": 1501,
+        "webp": "gallery-festival-portrait-1000.webp",
+        "jpg": "gallery-festival-portrait-1000.jpg",
+        "webp_kb": 122.2,
+        "jpg_kb": 197.4
+      }
+    ],
+    "source": "photos/IMG-20231227-WA0003.jpg.jpeg",
+    "aspect": "natural",
+    "focus": null
+  },
+  {
+    "name": "gallery-avarebele-stage",
+    "width": 1000,
+    "height": 1250,
+    "variants": [
+      {
+        "width": 400,
+        "height": 500,
+        "webp": "gallery-avarebele-stage-400.webp",
+        "jpg": "gallery-avarebele-stage-400.jpg",
+        "webp_kb": 34.3,
+        "jpg_kb": 41.4
+      },
+      {
+        "width": 700,
+        "height": 875,
+        "webp": "gallery-avarebele-stage-700.webp",
+        "jpg": "gallery-avarebele-stage-700.jpg",
+        "webp_kb": 85.4,
+        "jpg_kb": 107.6
+      },
+      {
+        "width": 1000,
+        "height": 1250,
+        "webp": "gallery-avarebele-stage-1000.webp",
+        "jpg": "gallery-avarebele-stage-1000.jpg",
+        "webp_kb": 149.3,
+        "jpg_kb": 195.5
+      }
+    ],
+    "source": "photos/20240105_103551.jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "name": "gallery-live",
+    "width": 1000,
+    "height": 1250,
+    "variants": [
+      {
+        "width": 400,
+        "height": 500,
+        "webp": "gallery-live-400.webp",
+        "jpg": "gallery-live-400.jpg",
+        "webp_kb": 40.9,
+        "jpg_kb": 48.4
+      },
+      {
+        "width": 700,
+        "height": 875,
+        "webp": "gallery-live-700.webp",
+        "jpg": "gallery-live-700.jpg",
+        "webp_kb": 103.4,
+        "jpg_kb": 130.7
+      },
+      {
+        "width": 1000,
+        "height": 1250,
+        "webp": "gallery-live-1000.webp",
+        "jpg": "gallery-live-1000.jpg",
+        "webp_kb": 170.4,
+        "jpg_kb": 227.9
+      }
+    ],
+    "source": "photos/20231231_214612.jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "name": "gallery-live-portrait",
+    "width": 989,
+    "height": 853,
+    "variants": [
+      {
+        "width": 400,
+        "height": 345,
+        "webp": "gallery-live-portrait-400.webp",
+        "jpg": "gallery-live-portrait-400.jpg",
+        "webp_kb": 16.2,
+        "jpg_kb": 23.2
+      },
+      {
+        "width": 700,
+        "height": 604,
+        "webp": "gallery-live-portrait-700.webp",
+        "jpg": "gallery-live-portrait-700.jpg",
+        "webp_kb": 31.6,
+        "jpg_kb": 53.7
+      },
+      {
+        "width": 989,
+        "height": 853,
+        "webp": "gallery-live-portrait-989.webp",
+        "jpg": "gallery-live-portrait-989.jpg",
+        "webp_kb": 48.7,
+        "jpg_kb": 59.5
+      }
+    ],
+    "source": "photos/IMG-20231018-WA0033.jpg.jpeg",
+    "aspect": "natural",
+    "focus": null
+  },
+  {
+    "name": "gallery-chittara",
+    "width": 1275,
+    "height": 825,
+    "variants": [
+      {
+        "width": 400,
+        "height": 259,
+        "webp": "gallery-chittara-400.webp",
+        "jpg": "gallery-chittara-400.jpg",
+        "webp_kb": 22.3,
+        "jpg_kb": 26.3
+      },
+      {
+        "width": 700,
+        "height": 453,
+        "webp": "gallery-chittara-700.webp",
+        "jpg": "gallery-chittara-700.jpg",
+        "webp_kb": 54.4,
+        "jpg_kb": 67.0
+      },
+      {
+        "width": 1000,
+        "height": 647,
+        "webp": "gallery-chittara-1000.webp",
+        "jpg": "gallery-chittara-1000.jpg",
+        "webp_kb": 93.7,
+        "jpg_kb": 123.8
+      }
+    ],
+    "source": "photos/IMG-20231018-WA0030.jpg.jpeg",
+    "aspect": "natural",
+    "focus": null
+  },
+  {
+    "name": "gallery-cultural",
+    "width": 2542,
+    "height": 2542,
+    "variants": [
+      {
+        "width": 400,
+        "height": 400,
+        "webp": "gallery-cultural-400.webp",
+        "jpg": "gallery-cultural-400.jpg",
+        "webp_kb": 19.7,
+        "jpg_kb": 27.7
+      },
+      {
+        "width": 700,
+        "height": 700,
+        "webp": "gallery-cultural-700.webp",
+        "jpg": "gallery-cultural-700.jpg",
+        "webp_kb": 49.8,
+        "jpg_kb": 73.1
+      },
+      {
+        "width": 1000,
+        "height": 1000,
+        "webp": "gallery-cultural-1000.webp",
+        "jpg": "gallery-cultural-1000.jpg",
+        "webp_kb": 106.1,
+        "jpg_kb": 142.9
+      }
+    ],
+    "source": "photos/IMG_20230314_114652_119.jpg.jpeg",
+    "aspect": "natural",
+    "focus": null
+  },
+  {
+    "name": "gallery-traditional-ceremony",
+    "width": 1000,
+    "height": 1250,
+    "variants": [
+      {
+        "width": 400,
+        "height": 500,
+        "webp": "gallery-traditional-ceremony-400.webp",
+        "jpg": "gallery-traditional-ceremony-400.jpg",
+        "webp_kb": 57.7,
+        "jpg_kb": 60.1
+      },
+      {
+        "width": 700,
+        "height": 875,
+        "webp": "gallery-traditional-ceremony-700.webp",
+        "jpg": "gallery-traditional-ceremony-700.jpg",
+        "webp_kb": 163.0,
+        "jpg_kb": 175.2
+      },
+      {
+        "width": 1000,
+        "height": 1250,
+        "webp": "gallery-traditional-ceremony-1000.webp",
+        "jpg": "gallery-traditional-ceremony-1000.jpg",
+        "webp_kb": 308.3,
+        "jpg_kb": 336.0
+      }
+    ],
+    "source": "photos/20240215_132954.jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "name": "gallery-festival-stage",
+    "width": 1000,
+    "height": 1250,
+    "variants": [
+      {
+        "width": 400,
+        "height": 500,
+        "webp": "gallery-festival-stage-400.webp",
+        "jpg": "gallery-festival-stage-400.jpg",
+        "webp_kb": 41.4,
+        "jpg_kb": 47.2
+      },
+      {
+        "width": 700,
+        "height": 875,
+        "webp": "gallery-festival-stage-700.webp",
+        "jpg": "gallery-festival-stage-700.jpg",
+        "webp_kb": 109.5,
+        "jpg_kb": 129.7
+      },
+      {
+        "width": 1000,
+        "height": 1250,
+        "webp": "gallery-festival-stage-1000.webp",
+        "jpg": "gallery-festival-stage-1000.jpg",
+        "webp_kb": 192.0,
+        "jpg_kb": 245.7
+      }
+    ],
+    "source": "photos/20231020_201945.jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "name": "gallery-crowd-energy",
+    "width": 1000,
+    "height": 1250,
+    "variants": [
+      {
+        "width": 400,
+        "height": 500,
+        "webp": "gallery-crowd-energy-400.webp",
+        "jpg": "gallery-crowd-energy-400.jpg",
+        "webp_kb": 39.6,
+        "jpg_kb": 46.9
+      },
+      {
+        "width": 700,
+        "height": 875,
+        "webp": "gallery-crowd-energy-700.webp",
+        "jpg": "gallery-crowd-energy-700.jpg",
+        "webp_kb": 97.6,
+        "jpg_kb": 122.2
+      },
+      {
+        "width": 1000,
+        "height": 1250,
+        "webp": "gallery-crowd-energy-1000.webp",
+        "jpg": "gallery-crowd-energy-1000.jpg",
+        "webp_kb": 165.8,
+        "jpg_kb": 216.0
+      }
+    ],
+    "source": "photos/20231231_214656.jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "name": "gallery-family",
+    "width": 1000,
+    "height": 1250,
+    "variants": [
+      {
+        "width": 400,
+        "height": 500,
+        "webp": "gallery-family-400.webp",
+        "jpg": "gallery-family-400.jpg",
+        "webp_kb": 30.5,
+        "jpg_kb": 39.0
+      },
+      {
+        "width": 700,
+        "height": 875,
+        "webp": "gallery-family-700.webp",
+        "jpg": "gallery-family-700.jpg",
+        "webp_kb": 69.9,
+        "jpg_kb": 98.0
+      },
+      {
+        "width": 1000,
+        "height": 1250,
+        "webp": "gallery-family-1000.webp",
+        "jpg": "gallery-family-1000.jpg",
+        "webp_kb": 114.4,
+        "jpg_kb": 174.0
+      }
+    ],
+    "source": "photos/20240121_172531.jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "name": "award-solo",
+    "width": 1200,
+    "height": 1500,
+    "variants": [
+      {
+        "width": 480,
+        "height": 600,
+        "webp": "award-solo-480.webp",
+        "jpg": "award-solo-480.jpg",
+        "webp_kb": 57.1,
+        "jpg_kb": 66.2
+      },
+      {
+        "width": 800,
+        "height": 1000,
+        "webp": "award-solo-800.webp",
+        "jpg": "award-solo-800.jpg",
+        "webp_kb": 147.7,
+        "jpg_kb": 170.8
+      },
+      {
+        "width": 1200,
+        "height": 1500,
+        "webp": "award-solo-1200.webp",
+        "jpg": "award-solo-1200.jpg",
+        "webp_kb": 302.3,
+        "jpg_kb": 359.3
+      }
+    ],
+    "source": "photos/20230829_134854.jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "name": "chittara-feature",
+    "width": 1275,
+    "height": 825,
+    "variants": [
+      {
+        "width": 600,
+        "height": 388,
+        "webp": "chittara-feature-600.webp",
+        "jpg": "chittara-feature-600.jpg",
+        "webp_kb": 43.0,
+        "jpg_kb": 52.1
+      },
+      {
+        "width": 1000,
+        "height": 647,
+        "webp": "chittara-feature-1000.webp",
+        "jpg": "chittara-feature-1000.jpg",
+        "webp_kb": 93.7,
+        "jpg_kb": 123.8
+      },
+      {
+        "width": 1275,
+        "height": 825,
+        "webp": "chittara-feature-1275.webp",
+        "jpg": "chittara-feature-1275.jpg",
+        "webp_kb": 133.7,
+        "jpg_kb": 174.9
+      }
+    ],
+    "source": "photos/IMG-20231018-WA0030.jpg.jpeg",
+    "aspect": "natural",
+    "focus": null
+  },
+  {
+    "name": "avarebele-feature",
+    "width": 1200,
+    "height": 1500,
+    "variants": [
+      {
+        "width": 480,
+        "height": 600,
+        "webp": "avarebele-feature-480.webp",
+        "jpg": "avarebele-feature-480.jpg",
+        "webp_kb": 44.0,
+        "jpg_kb": 58.5
+      },
+      {
+        "width": 800,
+        "height": 1000,
+        "webp": "avarebele-feature-800.webp",
+        "jpg": "avarebele-feature-800.jpg",
+        "webp_kb": 101.9,
+        "jpg_kb": 137.3
+      },
+      {
+        "width": 1200,
+        "height": 1500,
+        "webp": "avarebele-feature-1200.webp",
+        "jpg": "avarebele-feature-1200.jpg",
+        "webp_kb": 192.9,
+        "jpg_kb": 275.2
+      }
+    ],
+    "source": "photos/IMG20240218201419.jpg.jpeg",
+    "aspect": "4:5",
+    "focus": [
+      0.5,
+      0.3
+    ]
+  },
+  {
+    "name": "tv-serial",
+    "width": 960,
+    "height": 540,
+    "variants": [
+      {
+        "width": 400,
+        "height": 225,
+        "webp": "tv-serial-400.webp",
+        "jpg": "tv-serial-400.jpg",
+        "webp_kb": 8.7,
+        "jpg_kb": 14.3
+      },
+      {
+        "width": 640,
+        "height": 360,
+        "webp": "tv-serial-640.webp",
+        "jpg": "tv-serial-640.jpg",
+        "webp_kb": 14.2,
+        "jpg_kb": 26.0
+      },
+      {
+        "width": 960,
+        "height": 540,
+        "webp": "tv-serial-960.webp",
+        "jpg": "tv-serial-960.jpg",
+        "webp_kb": 21.2,
+        "jpg_kb": 43.8
+      }
+    ],
+    "source": "photos/Screenshot_2023-01-03-11-29-49-46_a23b203fd3aafc6dcb84e438dda678b6.jpg.jpeg",
+    "aspect": "16:9",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "name": "tv-anchor",
+    "width": 960,
+    "height": 540,
+    "variants": [
+      {
+        "width": 400,
+        "height": 225,
+        "webp": "tv-anchor-400.webp",
+        "jpg": "tv-anchor-400.jpg",
+        "webp_kb": 16.6,
+        "jpg_kb": 21.5
+      },
+      {
+        "width": 640,
+        "height": 360,
+        "webp": "tv-anchor-640.webp",
+        "jpg": "tv-anchor-640.jpg",
+        "webp_kb": 27.5,
+        "jpg_kb": 40.0
+      },
+      {
+        "width": 960,
+        "height": 540,
+        "webp": "tv-anchor-960.webp",
+        "jpg": "tv-anchor-960.jpg",
+        "webp_kb": 40.4,
+        "jpg_kb": 68.4
+      }
+    ],
+    "source": "photos/Screenshot_20200225-144415.jpg.jpeg",
+    "aspect": "16:9",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "name": "insta-1",
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 320,
+        "height": 320,
+        "webp": "insta-1-320.webp",
+        "jpg": "insta-1-320.jpg",
+        "webp_kb": 9.2,
+        "jpg_kb": 14.6
+      },
+      {
+        "width": 480,
+        "height": 480,
+        "webp": "insta-1-480.webp",
+        "jpg": "insta-1-480.jpg",
+        "webp_kb": 17.8,
+        "jpg_kb": 29.2
+      },
+      {
+        "width": 640,
+        "height": 640,
+        "webp": "insta-1-640.webp",
+        "jpg": "insta-1-640.jpg",
+        "webp_kb": 28.2,
+        "jpg_kb": 48.4
+      }
+    ],
+    "source": "photos/20240121_171910.jpg.jpeg",
+    "aspect": "1:1",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "name": "insta-2",
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 320,
+        "height": 320,
+        "webp": "insta-2-320.webp",
+        "jpg": "insta-2-320.jpg",
+        "webp_kb": 14.4,
+        "jpg_kb": 19.3
+      },
+      {
+        "width": 480,
+        "height": 480,
+        "webp": "insta-2-480.webp",
+        "jpg": "insta-2-480.jpg",
+        "webp_kb": 26.2,
+        "jpg_kb": 37.6
+      },
+      {
+        "width": 640,
+        "height": 640,
+        "webp": "insta-2-640.webp",
+        "jpg": "insta-2-640.jpg",
+        "webp_kb": 42.1,
+        "jpg_kb": 61.8
+      }
+    ],
+    "source": "photos/IMG_20230314_114652_119.jpg.jpeg",
+    "aspect": "1:1",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "name": "insta-3",
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 320,
+        "height": 320,
+        "webp": "insta-3-320.webp",
+        "jpg": "insta-3-320.jpg",
+        "webp_kb": 10.7,
+        "jpg_kb": 14.6
+      },
+      {
+        "width": 480,
+        "height": 480,
+        "webp": "insta-3-480.webp",
+        "jpg": "insta-3-480.jpg",
+        "webp_kb": 22.2,
+        "jpg_kb": 29.6
+      },
+      {
+        "width": 640,
+        "height": 640,
+        "webp": "insta-3-640.webp",
+        "jpg": "insta-3-640.jpg",
+        "webp_kb": 37.4,
+        "jpg_kb": 50.5
+      }
+    ],
+    "source": "photos/20240215_153636.jpg.jpeg",
+    "aspect": "1:1",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "name": "insta-4",
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 320,
+        "height": 320,
+        "webp": "insta-4-320.webp",
+        "jpg": "insta-4-320.jpg",
+        "webp_kb": 13.0,
+        "jpg_kb": 18.0
+      },
+      {
+        "width": 480,
+        "height": 480,
+        "webp": "insta-4-480.webp",
+        "jpg": "insta-4-480.jpg",
+        "webp_kb": 21.4,
+        "jpg_kb": 33.7
+      },
+      {
+        "width": 640,
+        "height": 640,
+        "webp": "insta-4-640.webp",
+        "jpg": "insta-4-640.jpg",
+        "webp_kb": 30.4,
+        "jpg_kb": 51.4
+      }
+    ],
+    "source": "photos/IMG-20231018-WA0033.jpg.jpeg",
+    "aspect": "1:1",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "name": "insta-5",
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 320,
+        "height": 320,
+        "webp": "insta-5-320.webp",
+        "jpg": "insta-5-320.jpg",
+        "webp_kb": 22.7,
+        "jpg_kb": 26.1
+      },
+      {
+        "width": 480,
+        "height": 480,
+        "webp": "insta-5-480.webp",
+        "jpg": "insta-5-480.jpg",
+        "webp_kb": 43.6,
+        "jpg_kb": 52.3
+      },
+      {
+        "width": 640,
+        "height": 640,
+        "webp": "insta-5-640.webp",
+        "jpg": "insta-5-640.jpg",
+        "webp_kb": 68.9,
+        "jpg_kb": 85.2
+      }
+    ],
+    "source": "photos/20231231_214656.jpg.jpeg",
+    "aspect": "1:1",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  },
+  {
+    "name": "insta-6",
+    "width": 640,
+    "height": 640,
+    "variants": [
+      {
+        "width": 320,
+        "height": 320,
+        "webp": "insta-6-320.webp",
+        "jpg": "insta-6-320.jpg",
+        "webp_kb": 15.7,
+        "jpg_kb": 20.1
+      },
+      {
+        "width": 480,
+        "height": 480,
+        "webp": "insta-6-480.webp",
+        "jpg": "insta-6-480.jpg",
+        "webp_kb": 29.7,
+        "jpg_kb": 39.3
+      },
+      {
+        "width": 640,
+        "height": 640,
+        "webp": "insta-6-640.webp",
+        "jpg": "insta-6-640.jpg",
+        "webp_kb": 43.6,
+        "jpg_kb": 62.6
+      }
+    ],
+    "source": "photos/20240121_172531.jpg.jpeg",
+    "aspect": "1:1",
+    "focus": [
+      0.5,
+      0.4
+    ]
+  }
+]

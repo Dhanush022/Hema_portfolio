@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Anchor Hema">
+  <rect width="64" height="64" rx="14" fill="#1C1A1A"/>
+  <rect x="25" y="10" width="14" height="26" rx="7" fill="none" stroke="#B28A45" stroke-width="2.6"/>
+  <path d="M18 30a14 14 0 0 0 28 0" fill="none" stroke="#B28A45" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M32 44v7M24 53h16" fill="none" stroke="#B28A45" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="32" cy="20" r="2" fill="#E8D9BF"/>
+</svg>

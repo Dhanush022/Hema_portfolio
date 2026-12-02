@@ -1,0 +1,29 @@
+{
+  "name": "Anchor Hema — Event Host & Emcee",
+  "short_name": "Anchor Hema",
+  "description": "Hema S, known as Anchor Hema, is a Bengaluru-based event host and emcee for corporate events, weddings, festivals, launches and live shows.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F8F5F0",
+  "theme_color": "#1C1A1A",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "assets/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
