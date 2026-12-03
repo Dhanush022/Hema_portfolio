@@ -82,43 +82,6 @@
     ]
   },
   {
-    "name": "about-warm",
-    "width": 640,
-    "height": 640,
-    "variants": [
-      {
-        "width": 320,
-        "height": 320,
-        "webp": "about-warm-320.webp",
-        "jpg": "about-warm-320.jpg",
-        "webp_kb": 19.8,
-        "jpg_kb": 23.9
-      },
-      {
-        "width": 480,
-        "height": 480,
-        "webp": "about-warm-480.webp",
-        "jpg": "about-warm-480.jpg",
-        "webp_kb": 33.9,
-        "jpg_kb": 44.6
-      },
-      {
-        "width": 640,
-        "height": 640,
-        "webp": "about-warm-640.webp",
-        "jpg": "about-warm-640.jpg",
-        "webp_kb": 48.3,
-        "jpg_kb": 68.6
-      }
-    ],
-    "source": "photos/IMG-20230329-WA0012.jpg.jpeg",
-    "aspect": "1:1",
-    "focus": [
-      0.5,
-      0.45
-    ]
-  },
-  {
     "name": "card-corporate",
     "width": 800,
     "height": 1000,
@@ -1446,77 +1409,77 @@
     ]
   },
   {
-    "name": "tv-serial",
-    "width": 960,
-    "height": 540,
+    "name": "tv-colors",
+    "width": 744,
+    "height": 558,
     "variants": [
       {
         "width": 400,
-        "height": 225,
-        "webp": "tv-serial-400.webp",
-        "jpg": "tv-serial-400.jpg",
-        "webp_kb": 8.7,
-        "jpg_kb": 14.3
+        "height": 300,
+        "webp": "tv-colors-400.webp",
+        "jpg": "tv-colors-400.jpg",
+        "webp_kb": 19.6,
+        "jpg_kb": 25.8
       },
       {
         "width": 640,
-        "height": 360,
-        "webp": "tv-serial-640.webp",
-        "jpg": "tv-serial-640.jpg",
-        "webp_kb": 14.2,
-        "jpg_kb": 26.0
+        "height": 480,
+        "webp": "tv-colors-640.webp",
+        "jpg": "tv-colors-640.jpg",
+        "webp_kb": 32.4,
+        "jpg_kb": 48.7
       },
       {
-        "width": 960,
-        "height": 540,
-        "webp": "tv-serial-960.webp",
-        "jpg": "tv-serial-960.jpg",
-        "webp_kb": 21.2,
-        "jpg_kb": 43.8
+        "width": 744,
+        "height": 558,
+        "webp": "tv-colors-744.webp",
+        "jpg": "tv-colors-744.jpg",
+        "webp_kb": 39.0,
+        "jpg_kb": 60.5
       }
     ],
-    "source": "photos/Screenshot_2023-01-03-11-29-49-46_a23b203fd3aafc6dcb84e438dda678b6.jpg.jpeg",
-    "aspect": "16:9",
+    "source": "photos/IMG-20220326-WA0015__01.jpg.jpeg",
+    "aspect": "4:3",
     "focus": [
       0.5,
-      0.5
+      0.45
     ]
   },
   {
-    "name": "tv-anchor",
+    "name": "tv-zee",
     "width": 960,
-    "height": 540,
+    "height": 720,
     "variants": [
       {
         "width": 400,
-        "height": 225,
-        "webp": "tv-anchor-400.webp",
-        "jpg": "tv-anchor-400.jpg",
-        "webp_kb": 16.6,
-        "jpg_kb": 21.5
+        "height": 300,
+        "webp": "tv-zee-400.webp",
+        "jpg": "tv-zee-400.jpg",
+        "webp_kb": 7.8,
+        "jpg_kb": 13.7
       },
       {
         "width": 640,
-        "height": 360,
-        "webp": "tv-anchor-640.webp",
-        "jpg": "tv-anchor-640.jpg",
-        "webp_kb": 27.5,
-        "jpg_kb": 40.0
+        "height": 480,
+        "webp": "tv-zee-640.webp",
+        "jpg": "tv-zee-640.jpg",
+        "webp_kb": 14.0,
+        "jpg_kb": 27.0
       },
       {
         "width": 960,
-        "height": 540,
-        "webp": "tv-anchor-960.webp",
-        "jpg": "tv-anchor-960.jpg",
-        "webp_kb": 40.4,
-        "jpg_kb": 68.4
+        "height": 720,
+        "webp": "tv-zee-960.webp",
+        "jpg": "tv-zee-960.jpg",
+        "webp_kb": 24.2,
+        "jpg_kb": 52.8
       }
     ],
-    "source": "photos/Screenshot_20200225-144415.jpg.jpeg",
-    "aspect": "16:9",
+    "source": "photos/Screenshot_2022-03-26-10-35-11-92_92460851df6f172a4592fca41cc2d2e6.jpg.jpeg",
+    "aspect": "4:3",
     "focus": [
       0.5,
-      0.5
+      0.42
     ]
   },
   {

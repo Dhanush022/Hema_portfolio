@@ -10,7 +10,6 @@ Only the source photos referenced below are kept in `photos/`. Unused originals 
 |---|---|---|---|
 | Hero portrait | `hero-hema` | `photos/20230702_192214.jpg.jpeg` | 4:5, focus 50% / 35% |
 | About portrait | `about-hema` | `photos/IMG-20230909-WA0031.jpg.jpeg` | 4:5 |
-| About family inset | `about-warm` | `photos/IMG-20230329-WA0012.jpg.jpeg` | Pre-crop y 19–82%, 1:1 |
 
 ## Event category cards
 
@@ -67,8 +66,10 @@ Note: `gallery-festival-cheer` tops out at 790px and `gallery-live-portrait` at 
 | Award feature | `award-solo` | `photos/20230829_134854.jpg.jpeg` | 4:5; plaque and trophy visible |
 | Chittara feature | `chittara-feature` | `photos/IMG-20231018-WA0030.jpg.jpeg` | natural aspect |
 | Avarebele feature | `avarebele-feature` | `photos/IMG20240218201419.jpg.jpeg` | 4:5 |
-| Kannada serials | `tv-serial` | `photos/Screenshot_2023-01-03-11-29-49-46_a23b203fd3aafc6dcb84e438dda678b6.jpg.jpeg` | 16:9 |
-| TV anchoring | `tv-anchor` | `photos/Screenshot_20200225-144415.jpg.jpeg` | 16:9 |
+| Colors Kannada serial | `tv-colors` | `photos/IMG-20220326-WA0015__01.jpg.jpeg` | 4:3 |
+| Zee Kannada serial | `tv-zee` | `photos/Screenshot_2022-03-26-10-35-11-92_92460851df6f172a4592fca41cc2d2e6.jpg.jpeg` | Pre-crop black bars y 27.5–72.5%, 4:3 |
+
+The Avarebele feature photograph shows Hema with a Karnataka MLA. The MLA’s name is intentionally omitted until it is confirmed.
 
 ## Instagram grid
 
@@ -95,7 +96,7 @@ Note: `gallery-festival-cheer` tops out at 790px and `gallery-live-portrait` at 
 ## Excluded
 
 - Blurry, duplicate, personal and low-resolution frames not used on the site were removed.
-- Only the 40 source photos referenced in `scripts/optimize_images.py` remain in `photos/`.
+- Only the 39 source photos referenced in `scripts/optimize_images.py` remain in `photos/`.
 
 ## Swapping photos
 

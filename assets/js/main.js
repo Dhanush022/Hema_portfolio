@@ -379,6 +379,82 @@
     });
   }
 
+  /* ---------- Scroll-driven hosting carousel (mobile) ---------- */
+
+  const hosting = document.querySelector(".hosting");
+  const hostingPin = hosting ? hosting.querySelector("[data-hosting-pin]") : null;
+  const hostingStage = hosting ? hosting.querySelector("[data-hosting-stage]") : null;
+  const hostingScroll = hosting ? hosting.querySelector("[data-hosting-scroll]") : null;
+  const hostingTrack = hosting ? hosting.querySelector("[data-hosting-track]") : null;
+  const hostingMobile = window.matchMedia("(max-width: 767px)");
+  const hostingReduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  let hostingActive = false;
+  let hostingDistance = 0;
+  let hostingStart = 0;
+  let hostingFrame = 0;
+
+  function hostingClamp(value, min, max) {
+    return Math.min(Math.max(value, min), max);
+  }
+
+  function hostingUpdate() {
+    if (!hostingActive) return;
+    const progress = hostingDistance
+      ? hostingClamp((window.scrollY - hostingStart) / hostingDistance, 0, 1)
+      : 0;
+    hostingTrack.style.transform =
+      "translate3d(" + (-progress * hostingDistance).toFixed(2) + "px, 0, 0)";
+  }
+
+  function hostingRefresh() {
+    if (!hostingActive) return;
+    hostingDistance = Math.max(0, hostingTrack.scrollWidth - hostingScroll.clientWidth);
+    hostingPin.style.height = hostingStage.offsetHeight + hostingDistance + "px";
+    const headerHeight =
+      parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--header-h")) || 0;
+    hostingStart = hostingPin.getBoundingClientRect().top + window.scrollY - headerHeight;
+    hostingUpdate();
+  }
+
+  function hostingOnScroll() {
+    if (!hostingActive || hostingFrame) return;
+    hostingFrame = window.requestAnimationFrame(function () {
+      hostingFrame = 0;
+      hostingUpdate();
+    });
+  }
+
+  function teardownHosting() {
+    hostingActive = false;
+    if (hosting) hosting.classList.remove("is-scroll-driven");
+    if (hostingPin) hostingPin.style.height = "";
+    if (hostingTrack) hostingTrack.style.transform = "";
+    window.removeEventListener("scroll", hostingOnScroll);
+  }
+
+  function setupHosting() {
+    if (!hosting || !hostingPin || !hostingStage || !hostingScroll || !hostingTrack) return;
+    teardownHosting();
+    if (!hostingMobile.matches || hostingReduce.matches) return;
+
+    hosting.classList.add("is-scroll-driven");
+    hostingActive = true;
+    window.addEventListener("scroll", hostingOnScroll, { passive: true });
+    hostingRefresh();
+  }
+
+  if (hosting) {
+    setupHosting();
+    hostingMobile.addEventListener("change", setupHosting);
+    hostingReduce.addEventListener("change", setupHosting);
+    window.addEventListener("resize", hostingRefresh, { passive: true });
+    window.addEventListener("load", hostingRefresh);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(hostingRefresh);
+    }
+  }
+
   /* ---------- Scrollspy ---------- */
 
   const navLinks = Array.prototype.slice.call(

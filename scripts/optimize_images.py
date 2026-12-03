@@ -31,8 +31,9 @@ JPEG_QUALITY = 80
 # Optional per-image pre-crops, as fractions of the EXIF-rotated source:
 # (left, top, right, bottom). Used to remove baked-in black bars.
 PRECROPS = {
-    "about-warm": (0.0, 0.19, 1.0, 0.82),
     "card-weddings": (0.236, 0.0, 0.747, 1.0),
+    # Phone screenshot with black bars above and below the TV frame.
+    "tv-zee": (0.0, 0.275, 1.0, 0.725),
 }
 
 # name, source, aspect (w, h) or None for natural, focal point, widths
@@ -40,7 +41,6 @@ ITEMS = [
     # Hero / about
     ("hero-hema", "20230702_192214.jpg.jpeg", (4, 5), (0.5, 0.35), [640, 960, 1280, 1600]),
     ("about-hema", "IMG-20230909-WA0031.jpg.jpeg", (4, 5), (0.5, 0.35), [480, 720, 960]),
-    ("about-warm", "IMG-20230329-WA0012.jpg.jpeg", (1, 1), (0.5, 0.45), [320, 480, 640]),
 
     # Event category cards
     ("card-corporate", "DSC_5934.JPG.jpeg", (4, 5), (0.5, 0.45), [400, 600, 800]),
@@ -84,8 +84,8 @@ ITEMS = [
     ("award-solo", "20230829_134854.jpg.jpeg", (4, 5), (0.5, 0.40), [480, 800, 1200]),
     ("chittara-feature", "IMG-20231018-WA0030.jpg.jpeg", None, None, [600, 1000, 1275]),
     ("avarebele-feature", "IMG20240218201419.jpg.jpeg", (4, 5), (0.5, 0.30), [480, 800, 1200]),
-    ("tv-serial", "Screenshot_2023-01-03-11-29-49-46_a23b203fd3aafc6dcb84e438dda678b6.jpg.jpeg", (16, 9), (0.5, 0.5), [400, 640, 960]),
-    ("tv-anchor", "Screenshot_20200225-144415.jpg.jpeg", (16, 9), (0.5, 0.5), [400, 640, 960]),
+    ("tv-colors", "IMG-20220326-WA0015__01.jpg.jpeg", (4, 3), (0.5, 0.45), [400, 640, 744]),
+    ("tv-zee", "Screenshot_2022-03-26-10-35-11-92_92460851df6f172a4592fca41cc2d2e6.jpg.jpeg", (4, 3), (0.5, 0.42), [400, 640, 960]),
 
     # Instagram grid
     ("insta-1", "20240121_171910.jpg.jpeg", (1, 1), (0.5, 0.40), [320, 480, 640]),
