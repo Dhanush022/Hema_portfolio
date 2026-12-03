@@ -150,11 +150,11 @@ The site is ready for static hosting.
 
 **Any shared host:** upload `index.html`, `assets/`, `site.webmanifest` and `robots.txt`. The `photos/` folder is source material for rebuilding images and does not need to be uploaded.
 
-When a domain is available:
+The live site is at **https://anchorhema.vercel.app/**. Its canonical, Open Graph, Twitter and JSON-LD URLs already point there. If the domain changes:
 
-1. Replace the placeholder `canonical` value in `index.html` with the live URL.
-2. Change `og:image` and `twitter:image` to absolute URLs (for example `https://domain.com/assets/img/og-image.jpg`) so WhatsApp/social previews work reliably.
-3. Update the JSON-LD `url` to the live URL.
+1. Update the `canonical` and `og:url` values in `index.html`.
+2. Update `og:image`, `twitter:image` and the JSON-LD `image` to the new absolute URLs.
+3. Update the JSON-LD `url`.
 4. Add a `sitemap.xml` and reference it in `robots.txt`.
 5. Optionally add analytics (privacy-friendly) if Hema wants visitor data.
 
