@@ -1492,31 +1492,31 @@
         "height": 320,
         "webp": "insta-1-320.webp",
         "jpg": "insta-1-320.jpg",
-        "webp_kb": 9.2,
-        "jpg_kb": 14.6
+        "webp_kb": 14.4,
+        "jpg_kb": 19.3
       },
       {
         "width": 480,
         "height": 480,
         "webp": "insta-1-480.webp",
         "jpg": "insta-1-480.jpg",
-        "webp_kb": 17.8,
-        "jpg_kb": 29.2
+        "webp_kb": 26.2,
+        "jpg_kb": 37.6
       },
       {
         "width": 640,
         "height": 640,
         "webp": "insta-1-640.webp",
         "jpg": "insta-1-640.jpg",
-        "webp_kb": 28.2,
-        "jpg_kb": 48.4
+        "webp_kb": 42.1,
+        "jpg_kb": 61.8
       }
     ],
-    "source": "photos/20240121_171910.jpg.jpeg",
+    "source": "photos/IMG_20230314_114652_119.jpg.jpeg",
     "aspect": "1:1",
     "focus": [
       0.5,
-      0.4
+      0.5
     ]
   },
   {
@@ -1529,31 +1529,31 @@
         "height": 320,
         "webp": "insta-2-320.webp",
         "jpg": "insta-2-320.jpg",
-        "webp_kb": 14.4,
-        "jpg_kb": 19.3
+        "webp_kb": 13.0,
+        "jpg_kb": 18.0
       },
       {
         "width": 480,
         "height": 480,
         "webp": "insta-2-480.webp",
         "jpg": "insta-2-480.jpg",
-        "webp_kb": 26.2,
-        "jpg_kb": 37.6
+        "webp_kb": 21.4,
+        "jpg_kb": 33.7
       },
       {
         "width": 640,
         "height": 640,
         "webp": "insta-2-640.webp",
         "jpg": "insta-2-640.jpg",
-        "webp_kb": 42.1,
-        "jpg_kb": 61.8
+        "webp_kb": 30.4,
+        "jpg_kb": 51.4
       }
     ],
-    "source": "photos/IMG_20230314_114652_119.jpg.jpeg",
+    "source": "photos/IMG-20231018-WA0033.jpg.jpeg",
     "aspect": "1:1",
     "focus": [
       0.5,
-      0.4
+      0.5
     ]
   },
   {
@@ -1566,27 +1566,27 @@
         "height": 320,
         "webp": "insta-3-320.webp",
         "jpg": "insta-3-320.jpg",
-        "webp_kb": 10.7,
-        "jpg_kb": 14.6
+        "webp_kb": 10.9,
+        "jpg_kb": 15.8
       },
       {
         "width": 480,
         "height": 480,
         "webp": "insta-3-480.webp",
         "jpg": "insta-3-480.jpg",
-        "webp_kb": 22.2,
-        "jpg_kb": 29.6
+        "webp_kb": 24.8,
+        "jpg_kb": 34.5
       },
       {
         "width": 640,
         "height": 640,
         "webp": "insta-3-640.webp",
         "jpg": "insta-3-640.jpg",
-        "webp_kb": 37.4,
-        "jpg_kb": 50.5
+        "webp_kb": 62.6,
+        "jpg_kb": 69.0
       }
     ],
-    "source": "photos/20240215_153636.jpg.jpeg",
+    "source": "photos/DSC_5934.JPG.jpeg",
     "aspect": "1:1",
     "focus": [
       0.5,
@@ -1603,31 +1603,31 @@
         "height": 320,
         "webp": "insta-4-320.webp",
         "jpg": "insta-4-320.jpg",
-        "webp_kb": 13.0,
-        "jpg_kb": 18.0
+        "webp_kb": 26.8,
+        "jpg_kb": 28.7
       },
       {
         "width": 480,
         "height": 480,
         "webp": "insta-4-480.webp",
         "jpg": "insta-4-480.jpg",
-        "webp_kb": 21.4,
-        "jpg_kb": 33.7
+        "webp_kb": 51.5,
+        "jpg_kb": 57.0
       },
       {
         "width": 640,
         "height": 640,
         "webp": "insta-4-640.webp",
         "jpg": "insta-4-640.jpg",
-        "webp_kb": 30.4,
-        "jpg_kb": 51.4
+        "webp_kb": 87.9,
+        "jpg_kb": 98.2
       }
     ],
-    "source": "photos/IMG-20231018-WA0033.jpg.jpeg",
+    "source": "photos/20231020_201945.jpg.jpeg",
     "aspect": "1:1",
     "focus": [
       0.5,
-      0.4
+      0.18
     ]
   },
   {
@@ -1640,31 +1640,31 @@
         "height": 320,
         "webp": "insta-5-320.webp",
         "jpg": "insta-5-320.jpg",
-        "webp_kb": 22.7,
-        "jpg_kb": 26.1
+        "webp_kb": 12.8,
+        "jpg_kb": 17.4
       },
       {
         "width": 480,
         "height": 480,
         "webp": "insta-5-480.webp",
         "jpg": "insta-5-480.jpg",
-        "webp_kb": 43.6,
-        "jpg_kb": 52.3
+        "webp_kb": 26.9,
+        "jpg_kb": 36.4
       },
       {
         "width": 640,
         "height": 640,
         "webp": "insta-5-640.webp",
         "jpg": "insta-5-640.jpg",
-        "webp_kb": 68.9,
-        "jpg_kb": 85.2
+        "webp_kb": 47.6,
+        "jpg_kb": 62.8
       }
     ],
-    "source": "photos/20231231_214656.jpg.jpeg",
+    "source": "photos/20230702_192214.jpg.jpeg",
     "aspect": "1:1",
     "focus": [
       0.5,
-      0.4
+      0.16
     ]
   },
   {
@@ -1677,31 +1677,31 @@
         "height": 320,
         "webp": "insta-6-320.webp",
         "jpg": "insta-6-320.jpg",
-        "webp_kb": 15.7,
-        "jpg_kb": 20.1
+        "webp_kb": 23.3,
+        "jpg_kb": 26.4
       },
       {
         "width": 480,
         "height": 480,
         "webp": "insta-6-480.webp",
         "jpg": "insta-6-480.jpg",
-        "webp_kb": 29.7,
-        "jpg_kb": 39.3
+        "webp_kb": 39.0,
+        "jpg_kb": 49.1
       },
       {
         "width": 640,
         "height": 640,
         "webp": "insta-6-640.webp",
         "jpg": "insta-6-640.jpg",
-        "webp_kb": 43.6,
-        "jpg_kb": 62.6
+        "webp_kb": 56.1,
+        "jpg_kb": 75.0
       }
     ],
-    "source": "photos/20240121_172531.jpg.jpeg",
+    "source": "photos/IMG-20231227-WA0003.jpg.jpeg",
     "aspect": "1:1",
     "focus": [
       0.5,
-      0.4
+      0.12
     ]
   }
 ]

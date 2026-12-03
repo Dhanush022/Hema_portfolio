@@ -73,14 +73,14 @@ The Avarebele feature photograph shows Hema with a Karnataka MLA. The MLA’s na
 
 ## Instagram grid
 
-| Tile | Output prefix | Source file |
-|---|---|---|
-| 1 | `insta-1` | `photos/20240121_171910.jpg.jpeg` |
-| 2 | `insta-2` | `photos/IMG_20230314_114652_119.jpg.jpeg` |
-| 3 | `insta-3` | `photos/20240215_153636.jpg.jpeg` |
-| 4 | `insta-4` | `photos/IMG-20231018-WA0033.jpg.jpeg` |
-| 5 | `insta-5` | `photos/20231231_214656.jpg.jpeg` |
-| 6 | `insta-6` | `photos/20240121_172531.jpg.jpeg` |
+| Tile | Output prefix | Source file | Crop |
+|---|---|---|---|
+| 1 | `insta-1` | `photos/IMG_20230314_114652_119.jpg.jpeg` | 1:1, focus 50% / 50% |
+| 2 | `insta-2` | `photos/IMG-20231018-WA0033.jpg.jpeg` | 1:1, focus 50% / 50% |
+| 3 | `insta-3` | `photos/DSC_5934.JPG.jpeg` | 1:1, focus 50% / 40% |
+| 4 | `insta-4` | `photos/20231020_201945.jpg.jpeg` | 1:1, focus 50% / 18% |
+| 5 | `insta-5` | `photos/20230702_192214.jpg.jpeg` | 1:1, focus 50% / 16% |
+| 6 | `insta-6` | `photos/IMG-20231227-WA0003.jpg.jpeg` | 1:1, focus 50% / 12% |
 
 ## Generated brand assets
 
