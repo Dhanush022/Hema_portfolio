@@ -1446,6 +1446,43 @@
     ]
   },
   {
+    "name": "tv-colors-2",
+    "width": 575,
+    "height": 431,
+    "variants": [
+      {
+        "width": 320,
+        "height": 240,
+        "webp": "tv-colors-2-320.webp",
+        "jpg": "tv-colors-2-320.jpg",
+        "webp_kb": 11.6,
+        "jpg_kb": 16.1
+      },
+      {
+        "width": 480,
+        "height": 360,
+        "webp": "tv-colors-2-480.webp",
+        "jpg": "tv-colors-2-480.jpg",
+        "webp_kb": 19.0,
+        "jpg_kb": 28.4
+      },
+      {
+        "width": 575,
+        "height": 431,
+        "webp": "tv-colors-2-575.webp",
+        "jpg": "tv-colors-2-575.jpg",
+        "webp_kb": 23.4,
+        "jpg_kb": 36.5
+      }
+    ],
+    "source": "photos/IMG-20230216-WA0024.jpg.jpeg",
+    "aspect": "4:3",
+    "focus": [
+      0.5,
+      0.5
+    ]
+  },
+  {
     "name": "tv-zee",
     "width": 960,
     "height": 720,
@@ -1480,6 +1517,43 @@
     "focus": [
       0.5,
       0.42
+    ]
+  },
+  {
+    "name": "tv-bengaluru",
+    "width": 920,
+    "height": 690,
+    "variants": [
+      {
+        "width": 400,
+        "height": 300,
+        "webp": "tv-bengaluru-400.webp",
+        "jpg": "tv-bengaluru-400.jpg",
+        "webp_kb": 18.9,
+        "jpg_kb": 25.4
+      },
+      {
+        "width": 640,
+        "height": 480,
+        "webp": "tv-bengaluru-640.webp",
+        "jpg": "tv-bengaluru-640.jpg",
+        "webp_kb": 30.2,
+        "jpg_kb": 47.2
+      },
+      {
+        "width": 920,
+        "height": 690,
+        "webp": "tv-bengaluru-920.webp",
+        "jpg": "tv-bengaluru-920.jpg",
+        "webp_kb": 45.0,
+        "jpg_kb": 78.0
+      }
+    ],
+    "source": "photos/Screenshot_20200225-144415.jpg.jpeg",
+    "aspect": "4:3",
+    "focus": [
+      0.5,
+      0.5
     ]
   },
   {

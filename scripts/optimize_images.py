@@ -34,6 +34,10 @@ PRECROPS = {
     "card-weddings": (0.236, 0.0, 0.747, 1.0),
     # Phone screenshot with black bars above and below the TV frame.
     "tv-zee": (0.0, 0.275, 1.0, 0.725),
+    # Phone photo of a TV: crop to the screen, removing the wall, watermark and bezel.
+    "tv-colors-2": (0.1102, 0.0917, 0.5594, 0.6903),
+    # Remove the appointment phone-number banner below the channel branding.
+    "tv-bengaluru": (0.1111, 0.0, 0.9630, 0.8042),
 }
 
 # name, source, aspect (w, h) or None for natural, focal point, widths
@@ -85,7 +89,9 @@ ITEMS = [
     ("chittara-feature", "IMG-20231018-WA0030.jpg.jpeg", None, None, [600, 1000, 1275]),
     ("avarebele-feature", "IMG20240218201419.jpg.jpeg", (4, 5), (0.5, 0.30), [480, 800, 1200]),
     ("tv-colors", "IMG-20220326-WA0015__01.jpg.jpeg", (4, 3), (0.5, 0.45), [400, 640, 744]),
+    ("tv-colors-2", "IMG-20230216-WA0024.jpg.jpeg", (4, 3), (0.5, 0.5), [320, 480, 575]),
     ("tv-zee", "Screenshot_2022-03-26-10-35-11-92_92460851df6f172a4592fca41cc2d2e6.jpg.jpeg", (4, 3), (0.5, 0.42), [400, 640, 960]),
+    ("tv-bengaluru", "Screenshot_20200225-144415.jpg.jpeg", (4, 3), (0.5, 0.5), [400, 640, 920]),
 
     # Instagram grid — centred solo portraits
     ("insta-1", "IMG_20230314_114652_119.jpg.jpeg", (1, 1), (0.5, 0.50), [320, 480, 640]),

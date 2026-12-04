@@ -2,7 +2,7 @@
 
 A mobile-first, single-page portfolio and booking site for **Hema S**, publicly known as **Anchor Hema** — event host and emcee, Bengaluru.
 
-This is the first draft built from the supplied PDF and 39 source photographs. Only the photos used on the site are kept, in `photos/`. It is a static site: HTML, CSS and vanilla JavaScript, with no framework, backend or build step.
+This is the first draft built from the supplied PDF and 41 source photographs. Only the photos used on the site are kept, in `photos/`. It is a static site: HTML, CSS and vanilla JavaScript, with no framework, backend or build step.
 
 ---
 
@@ -27,7 +27,7 @@ You can also double-click `index.html`, though a local server is closer to real 
 - **About Hema** — story, hosting style, quote and quick facts.
 - **What she hosts** — six photographic categories, the full 14-event list and a mobile scroll-driven carousel.
 - **Gallery** — 28 curated photos, category filters and a keyboard/swipe lightbox.
-- **Milestones & press** — Global Pride Award 2023, Chittara Magazine 2023, Avarebele Mela 2024, Colors Kannada and Zee Kannada screen work.
+- **Milestones & press** — Global Pride Award 2023, Chittara Magazine 2023, Avarebele Mela 2024, Colors Kannada and Zee Kannada serials, plus In Bengaluru anchoring.
 - **Instagram** — six-image grid linking to `@anchor_hemasrinivas`.
 - **Booking** — enquiry form that composes a WhatsApp message, plus direct call/WhatsApp options.
 - **Mobile sticky bar** — Call and WhatsApp always within reach.
@@ -47,7 +47,7 @@ hema_porfolio/
 ├── README.md
 ├── PHOTO-MAP.md
 ├── Anchor_Hema_Professional_Profile_Final.pdf
-├── photos/                      # 39 source photographs used by the pipeline
+├── photos/                      # 41 source photographs used by the pipeline
 │   └── README.md
 ├── assets/
 │   ├── css/styles.css
@@ -82,7 +82,7 @@ hema_porfolio/
 | Notable event | **Avarebele Mela 2024**, Basaweshwarnagar, Bengaluru |
 | Press | **Chittara Magazine, 2023** |
 | Quote | “I enjoy conversation. I wasn’t built for small talk.” |
-| Screen work | Colors Kannada and Zee Kannada serials, plus TV anchoring (programme names intentionally omitted) |
+| Screen work | Colors Kannada and Zee Kannada serials, plus In Bengaluru TV anchoring (programme names intentionally omitted) |
 | Pricing | On enquiry |
 | Phone / WhatsApp | +91 90665 19059 |
 | Instagram | https://www.instagram.com/anchor_hemasrinivas/ |
@@ -115,7 +115,7 @@ What the script does:
 
 **To replace a photo later:** overwrite the source file in `photos/` with the same filename and rerun the script, or edit the `ITEMS` list in `scripts/optimize_images.py` to point at a new file in `photos/`. Focus points and aspect ratios are set per image in that list. `PHOTO-MAP.md` lists every source → output relationship.
 
-Only the 39 photos referenced in `scripts/optimize_images.py` are kept in `photos/`. Unused originals were removed to keep the repository clean.
+Only the 41 photos referenced in `scripts/optimize_images.py` are kept in `photos/`. Unused originals were removed to keep the repository clean.
 
 The folder contains about 24 MB of generated images because every image has both WebP and JPEG at multiple widths. A visitor only downloads the sizes their screen needs, so actual page weight is far lower.
 

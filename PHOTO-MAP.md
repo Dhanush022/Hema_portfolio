@@ -67,7 +67,9 @@ Note: `gallery-festival-cheer` tops out at 790px and `gallery-live-portrait` at 
 | Chittara feature | `chittara-feature` | `photos/IMG-20231018-WA0030.jpg.jpeg` | natural aspect |
 | Avarebele feature | `avarebele-feature` | `photos/IMG20240218201419.jpg.jpeg` | 4:5 |
 | Colors Kannada serial | `tv-colors` | `photos/IMG-20220326-WA0015__01.jpg.jpeg` | 4:3 |
+| Colors Kannada serial (second still) | `tv-colors-2` | `photos/IMG-20230216-WA0024.jpg.jpeg` | Pre-crop screen area x 11–56%, y 9–69%, 4:3 |
 | Zee Kannada serial | `tv-zee` | `photos/Screenshot_2022-03-26-10-35-11-92_92460851df6f172a4592fca41cc2d2e6.jpg.jpeg` | Pre-crop black bars y 27.5–72.5%, 4:3 |
+| In Bengaluru anchoring | `tv-bengaluru` | `photos/Screenshot_20200225-144415.jpg.jpeg` | Pre-crop appointment banner below y 80%, 4:3 |
 
 The Avarebele feature photograph shows Hema with a Karnataka MLA. The MLA’s name is intentionally omitted until it is confirmed.
 
@@ -96,7 +98,7 @@ The Avarebele feature photograph shows Hema with a Karnataka MLA. The MLA’s na
 ## Excluded
 
 - Blurry, duplicate, personal and low-resolution frames not used on the site were removed.
-- Only the 39 source photos referenced in `scripts/optimize_images.py` remain in `photos/`.
+- Only the 41 source photos referenced in `scripts/optimize_images.py` remain in `photos/`.
 
 ## Swapping photos
 
