@@ -2,7 +2,7 @@
 
 A mobile-first, single-page portfolio and booking site for **Hema S**, publicly known as **Anchor Hema** — event host and emcee, Bengaluru.
 
-This is the first draft built from the supplied PDF and 41 source photographs. Only the photos used on the site are kept, in `photos/`. It is a static site: HTML, CSS and vanilla JavaScript, with no framework, backend or build step.
+This is the first draft built from the supplied PDF and 42 source photographs. Only the photos used on the site are kept, in `photos/`. It is a static site: HTML, CSS and vanilla JavaScript, with no framework, backend or build step.
 
 ---
 
@@ -26,14 +26,14 @@ You can also double-click `index.html`, though a local server is closer to real 
 - **Credibility strip** — 7+ years, 200+ events, Kannada &amp; English, 2023 award.
 - **About Hema** — story, hosting style, quote and quick facts.
 - **What she hosts** — six photographic categories, the full 14-event list and a mobile scroll-driven carousel.
-- **Gallery** — 28 curated photos, category filters and a keyboard/swipe lightbox.
+- **Gallery** — 29 curated photos, category filters and a keyboard/swipe lightbox.
 - **Milestones & press** — Global Pride Award 2023, Chittara Magazine 2023, Avarebele Mela 2024, Colors Kannada and Zee Kannada serials, plus In Bengaluru anchoring.
 - **Instagram** — six-image grid linking to `@anchor_hemasrinivas`.
 - **Booking** — enquiry form that composes a WhatsApp message, plus direct call/WhatsApp options.
 - **Mobile sticky bar** — Call and WhatsApp always within reach.
 - **SEO / sharing** — descriptive metadata, Open Graph image, JSON-LD `Person` schema, favicon, web manifest.
 - **Accessibility** — skip link, alt text, focus styles, keyboard lightbox, reduced-motion support, 44px+ touch targets.
-- **Performance** — responsive WebP/JPEG images, hero preload, lazy loading, no JS libraries.
+- **Performance** — responsive AVIF/WebP/JPEG images, hero preload, lazy loading, no JS libraries.
 
 ---
 
@@ -47,7 +47,7 @@ hema_porfolio/
 ├── README.md
 ├── PHOTO-MAP.md
 ├── Anchor_Hema_Professional_Profile_Final.pdf
-├── photos/                      # 41 source photographs used by the pipeline
+├── photos/                      # 42 source photographs used by the pipeline
 │   └── README.md
 ├── assets/
 │   ├── css/styles.css
@@ -108,16 +108,16 @@ What the script does:
 - Applies EXIF rotation — many phone photos are stored sideways.
 - Removes baked-in black bars with per-image pre-crops before the aspect crop.
 - Crops portraits/cards to a consistent aspect ratio around a chosen focal point.
-- Exports WebP + JPEG at responsive widths.
+- Exports AVIF + WebP + JPEG at responsive widths.
 - Generates the social share image, favicons, SVG mark and app icons.
 - Writes `assets/img/manifest.json`.
 - Clears old generated variants before rebuilding.
 
 **To replace a photo later:** overwrite the source file in `photos/` with the same filename and rerun the script, or edit the `ITEMS` list in `scripts/optimize_images.py` to point at a new file in `photos/`. Focus points and aspect ratios are set per image in that list. `PHOTO-MAP.md` lists every source → output relationship.
 
-Only the 41 photos referenced in `scripts/optimize_images.py` are kept in `photos/`. Unused originals were removed to keep the repository clean.
+Only the 42 photos referenced in `scripts/optimize_images.py` are kept in `photos/`. Unused originals were removed to keep the repository clean.
 
-The folder contains about 24 MB of generated images because every image has both WebP and JPEG at multiple widths. A visitor only downloads the sizes their screen needs, so actual page weight is far lower.
+The folder contains about 30 MB of generated images because every image has AVIF, WebP and JPEG at multiple widths. A visitor only downloads the sizes their screen needs, so actual page weight is far lower.
 
 ---
 

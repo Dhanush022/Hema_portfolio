@@ -1864,6 +1864,24 @@ body.nav-open .site-header .menu-toggle {
   }
 }
 
+@media (max-width: 767px) {
+  :root {
+    --section-y: clamp(40px, 8vw, 52px);
+  }
+
+  .section-head {
+    margin-bottom: 24px;
+  }
+
+  .hosting .section-head {
+    margin-bottom: 20px;
+  }
+
+  .gallery-toolbar {
+    margin-bottom: 18px;
+  }
+}
+
 @media (max-width: 767px) and (max-height: 700px) {
   .hosting.is-scroll-driven .section-intro {
     display: none;

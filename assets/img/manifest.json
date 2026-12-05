@@ -7,32 +7,40 @@
       {
         "width": 640,
         "height": 800,
+        "avif": "hero-hema-640.avif",
         "webp": "hero-hema-640.webp",
         "jpg": "hero-hema-640.jpg",
+        "avif_kb": 33.9,
         "webp_kb": 53.7,
         "jpg_kb": 74.5
       },
       {
         "width": 960,
         "height": 1200,
+        "avif": "hero-hema-960.avif",
         "webp": "hero-hema-960.webp",
         "jpg": "hero-hema-960.jpg",
+        "avif_kb": 69.2,
         "webp_kb": 111.4,
         "jpg_kb": 157.2
       },
       {
         "width": 1280,
         "height": 1600,
+        "avif": "hero-hema-1280.avif",
         "webp": "hero-hema-1280.webp",
         "jpg": "hero-hema-1280.jpg",
+        "avif_kb": 113.8,
         "webp_kb": 179.5,
         "jpg_kb": 263.2
       },
       {
         "width": 1600,
         "height": 2000,
+        "avif": "hero-hema-1600.avif",
         "webp": "hero-hema-1600.webp",
         "jpg": "hero-hema-1600.jpg",
+        "avif_kb": 161.5,
         "webp_kb": 250.5,
         "jpg_kb": 389.8
       }
@@ -52,24 +60,30 @@
       {
         "width": 480,
         "height": 600,
+        "avif": "about-hema-480.avif",
         "webp": "about-hema-480.webp",
         "jpg": "about-hema-480.jpg",
+        "avif_kb": 12.0,
         "webp_kb": 17.8,
         "jpg_kb": 31.6
       },
       {
         "width": 720,
         "height": 900,
+        "avif": "about-hema-720.avif",
         "webp": "about-hema-720.webp",
         "jpg": "about-hema-720.jpg",
+        "avif_kb": 20.3,
         "webp_kb": 29.2,
         "jpg_kb": 59.6
       },
       {
         "width": 960,
         "height": 1200,
+        "avif": "about-hema-960.avif",
         "webp": "about-hema-960.webp",
         "jpg": "about-hema-960.jpg",
+        "avif_kb": 30.3,
         "webp_kb": 42.3,
         "jpg_kb": 91.8
       }
@@ -89,24 +103,30 @@
       {
         "width": 400,
         "height": 500,
+        "avif": "card-corporate-400.avif",
         "webp": "card-corporate-400.webp",
         "jpg": "card-corporate-400.jpg",
+        "avif_kb": 17.2,
         "webp_kb": 24.4,
         "jpg_kb": 32.3
       },
       {
         "width": 600,
         "height": 750,
+        "avif": "card-corporate-600.avif",
         "webp": "card-corporate-600.webp",
         "jpg": "card-corporate-600.jpg",
+        "avif_kb": 34.7,
         "webp_kb": 80.4,
         "jpg_kb": 81.8
       },
       {
         "width": 800,
         "height": 1000,
+        "avif": "card-corporate-800.avif",
         "webp": "card-corporate-800.webp",
         "jpg": "card-corporate-800.jpg",
+        "avif_kb": 57.9,
         "webp_kb": 150.8,
         "jpg_kb": 150.5
       }
@@ -126,24 +146,30 @@
       {
         "width": 400,
         "height": 500,
+        "avif": "card-weddings-400.avif",
         "webp": "card-weddings-400.webp",
         "jpg": "card-weddings-400.jpg",
+        "avif_kb": 12.9,
         "webp_kb": 17.4,
         "jpg_kb": 26.5
       },
       {
         "width": 600,
         "height": 750,
+        "avif": "card-weddings-600.avif",
         "webp": "card-weddings-600.webp",
         "jpg": "card-weddings-600.jpg",
+        "avif_kb": 24.9,
         "webp_kb": 33.2,
         "jpg_kb": 53.6
       },
       {
         "width": 800,
         "height": 1000,
+        "avif": "card-weddings-800.avif",
         "webp": "card-weddings-800.webp",
         "jpg": "card-weddings-800.jpg",
+        "avif_kb": 37.5,
         "webp_kb": 49.1,
         "jpg_kb": 84.9
       }
@@ -163,24 +189,30 @@
       {
         "width": 400,
         "height": 500,
+        "avif": "card-public-400.avif",
         "webp": "card-public-400.webp",
         "jpg": "card-public-400.jpg",
+        "avif_kb": 19.6,
         "webp_kb": 34.6,
         "jpg_kb": 42.8
       },
       {
         "width": 600,
         "height": 750,
+        "avif": "card-public-600.avif",
         "webp": "card-public-600.webp",
         "jpg": "card-public-600.jpg",
+        "avif_kb": 34.3,
         "webp_kb": 58.1,
         "jpg_kb": 79.4
       },
       {
         "width": 800,
         "height": 1000,
+        "avif": "card-public-800.avif",
         "webp": "card-public-800.webp",
         "jpg": "card-public-800.jpg",
+        "avif_kb": 49.5,
         "webp_kb": 82.1,
         "jpg_kb": 120.8
       }
@@ -200,24 +232,30 @@
       {
         "width": 400,
         "height": 500,
+        "avif": "card-live-400.avif",
         "webp": "card-live-400.webp",
         "jpg": "card-live-400.jpg",
+        "avif_kb": 18.5,
         "webp_kb": 32.7,
         "jpg_kb": 40.4
       },
       {
         "width": 600,
         "height": 750,
+        "avif": "card-live-600.avif",
         "webp": "card-live-600.webp",
         "jpg": "card-live-600.jpg",
+        "avif_kb": 34.7,
         "webp_kb": 63.9,
         "jpg_kb": 80.5
       },
       {
         "width": 800,
         "height": 1000,
+        "avif": "card-live-800.avif",
         "webp": "card-live-800.webp",
         "jpg": "card-live-800.jpg",
+        "avif_kb": 55.7,
         "webp_kb": 101.8,
         "jpg_kb": 131.9
       }
@@ -237,24 +275,30 @@
       {
         "width": 400,
         "height": 500,
+        "avif": "card-launches-400.avif",
         "webp": "card-launches-400.webp",
         "jpg": "card-launches-400.jpg",
+        "avif_kb": 26.0,
         "webp_kb": 44.1,
         "jpg_kb": 48.4
       },
       {
         "width": 600,
         "height": 750,
+        "avif": "card-launches-600.avif",
         "webp": "card-launches-600.webp",
         "jpg": "card-launches-600.jpg",
+        "avif_kb": 53.5,
         "webp_kb": 92.2,
         "jpg_kb": 102.8
       },
       {
         "width": 800,
         "height": 1000,
+        "avif": "card-launches-800.avif",
         "webp": "card-launches-800.webp",
         "jpg": "card-launches-800.jpg",
+        "avif_kb": 89.8,
         "webp_kb": 156.1,
         "jpg_kb": 175.9
       }
@@ -274,24 +318,30 @@
       {
         "width": 400,
         "height": 500,
+        "avif": "card-private-400.avif",
         "webp": "card-private-400.webp",
         "jpg": "card-private-400.jpg",
+        "avif_kb": 27.2,
         "webp_kb": 50.7,
         "jpg_kb": 54.5
       },
       {
         "width": 600,
         "height": 750,
+        "avif": "card-private-600.avif",
         "webp": "card-private-600.webp",
         "jpg": "card-private-600.jpg",
+        "avif_kb": 50.9,
         "webp_kb": 93.5,
         "jpg_kb": 106.4
       },
       {
         "width": 800,
         "height": 1000,
+        "avif": "card-private-800.avif",
         "webp": "card-private-800.webp",
         "jpg": "card-private-800.jpg",
+        "avif_kb": 75.9,
         "webp_kb": 137.5,
         "jpg_kb": 166.1
       }
@@ -311,24 +361,30 @@
       {
         "width": 400,
         "height": 267,
+        "avif": "gallery-crowd-400.avif",
         "webp": "gallery-crowd-400.webp",
         "jpg": "gallery-crowd-400.jpg",
+        "avif_kb": 15.0,
         "webp_kb": 27.7,
         "jpg_kb": 29.5
       },
       {
         "width": 700,
         "height": 467,
+        "avif": "gallery-crowd-700.avif",
         "webp": "gallery-crowd-700.webp",
         "jpg": "gallery-crowd-700.jpg",
+        "avif_kb": 36.5,
         "webp_kb": 64.0,
         "jpg_kb": 75.1
       },
       {
         "width": 1000,
         "height": 668,
+        "avif": "gallery-crowd-1000.avif",
         "webp": "gallery-crowd-1000.webp",
         "jpg": "gallery-crowd-1000.jpg",
+        "avif_kb": 61.0,
         "webp_kb": 106.1,
         "jpg_kb": 131.0
       }
@@ -345,24 +401,30 @@
       {
         "width": 400,
         "height": 300,
+        "avif": "gallery-festival-cheer-400.avif",
         "webp": "gallery-festival-cheer-400.webp",
         "jpg": "gallery-festival-cheer-400.jpg",
+        "avif_kb": 10.1,
         "webp_kb": 16.6,
         "jpg_kb": 22.7
       },
       {
         "width": 700,
         "height": 525,
+        "avif": "gallery-festival-cheer-700.avif",
         "webp": "gallery-festival-cheer-700.webp",
         "jpg": "gallery-festival-cheer-700.jpg",
+        "avif_kb": 20.2,
         "webp_kb": 31.4,
         "jpg_kb": 50.7
       },
       {
         "width": 790,
         "height": 593,
+        "avif": "gallery-festival-cheer-790.avif",
         "webp": "gallery-festival-cheer-790.webp",
         "jpg": "gallery-festival-cheer-790.jpg",
+        "avif_kb": 24.0,
         "webp_kb": 36.0,
         "jpg_kb": 60.5
       }
@@ -379,24 +441,30 @@
       {
         "width": 400,
         "height": 266,
+        "avif": "gallery-award-group-400.avif",
         "webp": "gallery-award-group-400.webp",
         "jpg": "gallery-award-group-400.jpg",
+        "avif_kb": 15.4,
         "webp_kb": 20.8,
         "jpg_kb": 25.2
       },
       {
         "width": 700,
         "height": 466,
+        "avif": "gallery-award-group-700.avif",
         "webp": "gallery-award-group-700.webp",
         "jpg": "gallery-award-group-700.jpg",
+        "avif_kb": 34.1,
         "webp_kb": 51.4,
         "jpg_kb": 65.2
       },
       {
         "width": 1000,
         "height": 666,
+        "avif": "gallery-award-group-1000.avif",
         "webp": "gallery-award-group-1000.webp",
         "jpg": "gallery-award-group-1000.jpg",
+        "avif_kb": 62.1,
         "webp_kb": 100.0,
         "jpg_kb": 125.7
       }
@@ -413,24 +481,30 @@
       {
         "width": 400,
         "height": 400,
+        "avif": "gallery-birthday-400.avif",
         "webp": "gallery-birthday-400.webp",
         "jpg": "gallery-birthday-400.jpg",
+        "avif_kb": 22.9,
         "webp_kb": 42.3,
         "jpg_kb": 45.0
       },
       {
         "width": 700,
         "height": 700,
+        "avif": "gallery-birthday-700.avif",
         "webp": "gallery-birthday-700.webp",
         "jpg": "gallery-birthday-700.jpg",
+        "avif_kb": 57.6,
         "webp_kb": 105.9,
         "jpg_kb": 118.5
       },
       {
         "width": 1000,
         "height": 1000,
+        "avif": "gallery-birthday-1000.avif",
         "webp": "gallery-birthday-1000.webp",
         "jpg": "gallery-birthday-1000.jpg",
+        "avif_kb": 93.8,
         "webp_kb": 170.6,
         "jpg_kb": 206.0
       }
@@ -440,41 +514,84 @@
     "focus": null
   },
   {
-    "name": "gallery-corporate-annual",
-    "width": 1000,
-    "height": 1250,
+    "name": "gallery-celebrity-night",
+    "width": 1280,
+    "height": 1280,
     "variants": [
       {
         "width": 400,
-        "height": 500,
-        "webp": "gallery-corporate-annual-400.webp",
-        "jpg": "gallery-corporate-annual-400.jpg",
-        "webp_kb": 25.0,
-        "jpg_kb": 34.2
+        "height": 400,
+        "avif": "gallery-celebrity-night-400.avif",
+        "webp": "gallery-celebrity-night-400.webp",
+        "jpg": "gallery-celebrity-night-400.jpg",
+        "avif_kb": 15.0,
+        "webp_kb": 24.9,
+        "jpg_kb": 31.5
       },
       {
         "width": 700,
-        "height": 875,
-        "webp": "gallery-corporate-annual-700.webp",
-        "jpg": "gallery-corporate-annual-700.jpg",
-        "webp_kb": 72.0,
-        "jpg_kb": 96.8
+        "height": 700,
+        "avif": "gallery-celebrity-night-700.avif",
+        "webp": "gallery-celebrity-night-700.webp",
+        "jpg": "gallery-celebrity-night-700.jpg",
+        "avif_kb": 34.4,
+        "webp_kb": 53.0,
+        "jpg_kb": 78.1
       },
       {
         "width": 1000,
-        "height": 1250,
-        "webp": "gallery-corporate-annual-1000.webp",
-        "jpg": "gallery-corporate-annual-1000.jpg",
-        "webp_kb": 133.3,
-        "jpg_kb": 186.7
+        "height": 1000,
+        "avif": "gallery-celebrity-night-1000.avif",
+        "webp": "gallery-celebrity-night-1000.webp",
+        "jpg": "gallery-celebrity-night-1000.jpg",
+        "avif_kb": 56.0,
+        "webp_kb": 83.5,
+        "jpg_kb": 134.0
       }
     ],
-    "source": "photos/20230702_213626.jpg.jpeg",
-    "aspect": "4:5",
-    "focus": [
-      0.5,
-      0.35
-    ]
+    "source": "photos/celebrity-night-group.jpg.jpeg",
+    "aspect": "natural",
+    "focus": null
+  },
+  {
+    "name": "gallery-celebrity-stage",
+    "width": 1200,
+    "height": 1472,
+    "variants": [
+      {
+        "width": 400,
+        "height": 491,
+        "avif": "gallery-celebrity-stage-400.avif",
+        "webp": "gallery-celebrity-stage-400.webp",
+        "jpg": "gallery-celebrity-stage-400.jpg",
+        "avif_kb": 21.2,
+        "webp_kb": 35.1,
+        "jpg_kb": 42.9
+      },
+      {
+        "width": 700,
+        "height": 859,
+        "avif": "gallery-celebrity-stage-700.avif",
+        "webp": "gallery-celebrity-stage-700.webp",
+        "jpg": "gallery-celebrity-stage-700.jpg",
+        "avif_kb": 46.4,
+        "webp_kb": 73.9,
+        "jpg_kb": 100.9
+      },
+      {
+        "width": 1000,
+        "height": 1227,
+        "avif": "gallery-celebrity-stage-1000.avif",
+        "webp": "gallery-celebrity-stage-1000.webp",
+        "jpg": "gallery-celebrity-stage-1000.jpg",
+        "avif_kb": 73.1,
+        "webp_kb": 109.7,
+        "jpg_kb": 169.5
+      }
+    ],
+    "source": "photos/celebrity-stage-guest.jpg.jpeg",
+    "aspect": "natural",
+    "focus": null
   },
   {
     "name": "gallery-stage-interview",
@@ -484,24 +601,30 @@
       {
         "width": 400,
         "height": 267,
+        "avif": "gallery-stage-interview-400.avif",
         "webp": "gallery-stage-interview-400.webp",
         "jpg": "gallery-stage-interview-400.jpg",
+        "avif_kb": 10.1,
         "webp_kb": 15.7,
         "jpg_kb": 20.3
       },
       {
         "width": 700,
         "height": 466,
+        "avif": "gallery-stage-interview-700.avif",
         "webp": "gallery-stage-interview-700.webp",
         "jpg": "gallery-stage-interview-700.jpg",
+        "avif_kb": 23.0,
         "webp_kb": 37.5,
         "jpg_kb": 50.2
       },
       {
         "width": 1000,
         "height": 666,
+        "avif": "gallery-stage-interview-1000.avif",
         "webp": "gallery-stage-interview-1000.webp",
         "jpg": "gallery-stage-interview-1000.jpg",
+        "avif_kb": 40.4,
         "webp_kb": 65.4,
         "jpg_kb": 91.8
       }
@@ -518,24 +641,30 @@
       {
         "width": 400,
         "height": 500,
+        "avif": "gallery-conference-400.avif",
         "webp": "gallery-conference-400.webp",
         "jpg": "gallery-conference-400.jpg",
+        "avif_kb": 14.5,
         "webp_kb": 22.2,
         "jpg_kb": 32.6
       },
       {
         "width": 700,
         "height": 875,
+        "avif": "gallery-conference-700.avif",
         "webp": "gallery-conference-700.webp",
         "jpg": "gallery-conference-700.jpg",
+        "avif_kb": 33.5,
         "webp_kb": 48.8,
         "jpg_kb": 81.0
       },
       {
         "width": 1000,
         "height": 1250,
+        "avif": "gallery-conference-1000.avif",
         "webp": "gallery-conference-1000.webp",
         "jpg": "gallery-conference-1000.jpg",
+        "avif_kb": 56.4,
         "webp_kb": 78.8,
         "jpg_kb": 141.5
       }
@@ -555,24 +684,30 @@
       {
         "width": 400,
         "height": 500,
+        "avif": "gallery-anniversary-400.avif",
         "webp": "gallery-anniversary-400.webp",
         "jpg": "gallery-anniversary-400.jpg",
+        "avif_kb": 15.9,
         "webp_kb": 25.2,
         "jpg_kb": 34.7
       },
       {
         "width": 700,
         "height": 875,
+        "avif": "gallery-anniversary-700.avif",
         "webp": "gallery-anniversary-700.webp",
         "jpg": "gallery-anniversary-700.jpg",
+        "avif_kb": 36.3,
         "webp_kb": 58.8,
         "jpg_kb": 87.2
       },
       {
         "width": 1000,
         "height": 1250,
+        "avif": "gallery-anniversary-1000.avif",
         "webp": "gallery-anniversary-1000.webp",
         "jpg": "gallery-anniversary-1000.jpg",
+        "avif_kb": 63.9,
         "webp_kb": 104.5,
         "jpg_kb": 157.9
       }
@@ -592,24 +727,30 @@
       {
         "width": 400,
         "height": 267,
+        "avif": "gallery-corporate-stage-400.avif",
         "webp": "gallery-corporate-stage-400.webp",
         "jpg": "gallery-corporate-stage-400.jpg",
+        "avif_kb": 16.1,
         "webp_kb": 28.6,
         "jpg_kb": 31.0
       },
       {
         "width": 700,
         "height": 466,
+        "avif": "gallery-corporate-stage-700.avif",
         "webp": "gallery-corporate-stage-700.webp",
         "jpg": "gallery-corporate-stage-700.jpg",
+        "avif_kb": 39.2,
         "webp_kb": 68.5,
         "jpg_kb": 78.8
       },
       {
         "width": 1000,
         "height": 666,
+        "avif": "gallery-corporate-stage-1000.avif",
         "webp": "gallery-corporate-stage-1000.webp",
         "jpg": "gallery-corporate-stage-1000.jpg",
+        "avif_kb": 65.2,
         "webp_kb": 110.9,
         "jpg_kb": 138.5
       }
@@ -626,24 +767,30 @@
       {
         "width": 400,
         "height": 500,
+        "avif": "gallery-red-carpet-400.avif",
         "webp": "gallery-red-carpet-400.webp",
         "jpg": "gallery-red-carpet-400.jpg",
+        "avif_kb": 35.7,
         "webp_kb": 61.8,
         "jpg_kb": 63.6
       },
       {
         "width": 700,
         "height": 875,
+        "avif": "gallery-red-carpet-700.avif",
         "webp": "gallery-red-carpet-700.webp",
         "jpg": "gallery-red-carpet-700.jpg",
+        "avif_kb": 110.2,
         "webp_kb": 191.4,
         "jpg_kb": 194.4
       },
       {
         "width": 1000,
         "height": 1250,
+        "avif": "gallery-red-carpet-1000.avif",
         "webp": "gallery-red-carpet-1000.webp",
         "jpg": "gallery-red-carpet-1000.jpg",
+        "avif_kb": 220.4,
         "webp_kb": 379.1,
         "jpg_kb": 390.9
       }
@@ -663,24 +810,30 @@
       {
         "width": 400,
         "height": 267,
+        "avif": "gallery-store-crowd-400.avif",
         "webp": "gallery-store-crowd-400.webp",
         "jpg": "gallery-store-crowd-400.jpg",
+        "avif_kb": 14.3,
         "webp_kb": 17.0,
         "jpg_kb": 21.8
       },
       {
         "width": 700,
         "height": 467,
+        "avif": "gallery-store-crowd-700.avif",
         "webp": "gallery-store-crowd-700.webp",
         "jpg": "gallery-store-crowd-700.jpg",
+        "avif_kb": 28.3,
         "webp_kb": 37.8,
         "jpg_kb": 52.8
       },
       {
         "width": 1000,
         "height": 667,
+        "avif": "gallery-store-crowd-1000.avif",
         "webp": "gallery-store-crowd-1000.webp",
         "jpg": "gallery-store-crowd-1000.jpg",
+        "avif_kb": 43.4,
         "webp_kb": 59.5,
         "jpg_kb": 89.8
       }
@@ -700,24 +853,30 @@
       {
         "width": 400,
         "height": 225,
+        "avif": "gallery-store-launch-400.avif",
         "webp": "gallery-store-launch-400.webp",
         "jpg": "gallery-store-launch-400.jpg",
+        "avif_kb": 12.5,
         "webp_kb": 15.3,
         "jpg_kb": 19.1
       },
       {
         "width": 700,
         "height": 394,
+        "avif": "gallery-store-launch-700.avif",
         "webp": "gallery-store-launch-700.webp",
         "jpg": "gallery-store-launch-700.jpg",
+        "avif_kb": 26.2,
         "webp_kb": 38.2,
         "jpg_kb": 49.9
       },
       {
         "width": 1000,
         "height": 562,
+        "avif": "gallery-store-launch-1000.avif",
         "webp": "gallery-store-launch-1000.webp",
         "jpg": "gallery-store-launch-1000.jpg",
+        "avif_kb": 44.9,
         "webp_kb": 69.7,
         "jpg_kb": 93.5
       }
@@ -734,24 +893,30 @@
       {
         "width": 400,
         "height": 500,
+        "avif": "gallery-reception-400.avif",
         "webp": "gallery-reception-400.webp",
         "jpg": "gallery-reception-400.jpg",
+        "avif_kb": 14.3,
         "webp_kb": 18.4,
         "jpg_kb": 27.8
       },
       {
         "width": 700,
         "height": 875,
+        "avif": "gallery-reception-700.avif",
         "webp": "gallery-reception-700.webp",
         "jpg": "gallery-reception-700.jpg",
+        "avif_kb": 42.0,
         "webp_kb": 59.7,
         "jpg_kb": 82.7
       },
       {
         "width": 1000,
         "height": 1250,
+        "avif": "gallery-reception-1000.avif",
         "webp": "gallery-reception-1000.webp",
         "jpg": "gallery-reception-1000.jpg",
+        "avif_kb": 81.1,
         "webp_kb": 119.3,
         "jpg_kb": 163.7
       }
@@ -771,24 +936,30 @@
       {
         "width": 400,
         "height": 500,
+        "avif": "gallery-celebration-stage-400.avif",
         "webp": "gallery-celebration-stage-400.webp",
         "jpg": "gallery-celebration-stage-400.jpg",
+        "avif_kb": 21.0,
         "webp_kb": 35.2,
         "jpg_kb": 42.5
       },
       {
         "width": 700,
         "height": 875,
+        "avif": "gallery-celebration-stage-700.avif",
         "webp": "gallery-celebration-stage-700.webp",
         "jpg": "gallery-celebration-stage-700.jpg",
+        "avif_kb": 48.6,
         "webp_kb": 86.0,
         "jpg_kb": 111.0
       },
       {
         "width": 1000,
         "height": 1250,
+        "avif": "gallery-celebration-stage-1000.avif",
         "webp": "gallery-celebration-stage-1000.webp",
         "jpg": "gallery-celebration-stage-1000.jpg",
+        "avif_kb": 81.7,
         "webp_kb": 146.8,
         "jpg_kb": 203.7
       }
@@ -808,24 +979,30 @@
       {
         "width": 400,
         "height": 400,
+        "avif": "gallery-naming-400.avif",
         "webp": "gallery-naming-400.webp",
         "jpg": "gallery-naming-400.jpg",
+        "avif_kb": 16.5,
         "webp_kb": 28.7,
         "jpg_kb": 34.5
       },
       {
         "width": 700,
         "height": 700,
+        "avif": "gallery-naming-700.avif",
         "webp": "gallery-naming-700.webp",
         "jpg": "gallery-naming-700.jpg",
+        "avif_kb": 37.1,
         "webp_kb": 62.2,
         "jpg_kb": 83.6
       },
       {
         "width": 1000,
         "height": 1000,
+        "avif": "gallery-naming-1000.avif",
         "webp": "gallery-naming-1000.webp",
         "jpg": "gallery-naming-1000.jpg",
+        "avif_kb": 60.5,
         "webp_kb": 97.4,
         "jpg_kb": 143.1
       }
@@ -842,24 +1019,30 @@
       {
         "width": 400,
         "height": 500,
+        "avif": "gallery-kids-400.avif",
         "webp": "gallery-kids-400.webp",
         "jpg": "gallery-kids-400.jpg",
+        "avif_kb": 22.5,
         "webp_kb": 39.3,
         "jpg_kb": 46.2
       },
       {
         "width": 700,
         "height": 875,
+        "avif": "gallery-kids-700.avif",
         "webp": "gallery-kids-700.webp",
         "jpg": "gallery-kids-700.jpg",
+        "avif_kb": 58.3,
         "webp_kb": 101.9,
         "jpg_kb": 124.7
       },
       {
         "width": 1000,
         "height": 1250,
+        "avif": "gallery-kids-1000.avif",
         "webp": "gallery-kids-1000.webp",
         "jpg": "gallery-kids-1000.jpg",
+        "avif_kb": 101.5,
         "webp_kb": 172.6,
         "jpg_kb": 227.2
       }
@@ -879,24 +1062,30 @@
       {
         "width": 400,
         "height": 187,
+        "avif": "gallery-ganesh-400.avif",
         "webp": "gallery-ganesh-400.webp",
         "jpg": "gallery-ganesh-400.jpg",
+        "avif_kb": 12.6,
         "webp_kb": 21.6,
         "jpg_kb": 22.9
       },
       {
         "width": 700,
         "height": 327,
+        "avif": "gallery-ganesh-700.avif",
         "webp": "gallery-ganesh-700.webp",
         "jpg": "gallery-ganesh-700.jpg",
+        "avif_kb": 32.1,
         "webp_kb": 57.0,
         "jpg_kb": 62.1
       },
       {
         "width": 1000,
         "height": 467,
+        "avif": "gallery-ganesh-1000.avif",
         "webp": "gallery-ganesh-1000.webp",
         "jpg": "gallery-ganesh-1000.jpg",
+        "avif_kb": 58.7,
         "webp_kb": 106.9,
         "jpg_kb": 118.6
       }
@@ -913,24 +1102,30 @@
       {
         "width": 400,
         "height": 500,
+        "avif": "gallery-avarebele-400.avif",
         "webp": "gallery-avarebele-400.webp",
         "jpg": "gallery-avarebele-400.jpg",
+        "avif_kb": 20.6,
         "webp_kb": 33.4,
         "jpg_kb": 43.6
       },
       {
         "width": 700,
         "height": 875,
+        "avif": "gallery-avarebele-700.avif",
         "webp": "gallery-avarebele-700.webp",
         "jpg": "gallery-avarebele-700.jpg",
+        "avif_kb": 47.9,
         "webp_kb": 81.4,
         "jpg_kb": 110.5
       },
       {
         "width": 1000,
         "height": 1250,
+        "avif": "gallery-avarebele-1000.avif",
         "webp": "gallery-avarebele-1000.webp",
         "jpg": "gallery-avarebele-1000.jpg",
+        "avif_kb": 82.5,
         "webp_kb": 142.3,
         "jpg_kb": 201.0
       }
@@ -950,24 +1145,30 @@
       {
         "width": 400,
         "height": 600,
+        "avif": "gallery-festival-portrait-400.avif",
         "webp": "gallery-festival-portrait-400.webp",
         "jpg": "gallery-festival-portrait-400.jpg",
+        "avif_kb": 23.2,
         "webp_kb": 41.0,
         "jpg_kb": 50.2
       },
       {
         "width": 700,
         "height": 1051,
+        "avif": "gallery-festival-portrait-700.avif",
         "webp": "gallery-festival-portrait-700.webp",
         "jpg": "gallery-festival-portrait-700.jpg",
+        "avif_kb": 49.2,
         "webp_kb": 81.1,
         "jpg_kb": 117.6
       },
       {
         "width": 1000,
         "height": 1501,
+        "avif": "gallery-festival-portrait-1000.avif",
         "webp": "gallery-festival-portrait-1000.webp",
         "jpg": "gallery-festival-portrait-1000.jpg",
+        "avif_kb": 77.9,
         "webp_kb": 122.2,
         "jpg_kb": 197.4
       }
@@ -984,24 +1185,30 @@
       {
         "width": 400,
         "height": 500,
+        "avif": "gallery-avarebele-stage-400.avif",
         "webp": "gallery-avarebele-stage-400.webp",
         "jpg": "gallery-avarebele-stage-400.jpg",
+        "avif_kb": 21.7,
         "webp_kb": 34.3,
         "jpg_kb": 41.4
       },
       {
         "width": 700,
         "height": 875,
+        "avif": "gallery-avarebele-stage-700.avif",
         "webp": "gallery-avarebele-stage-700.webp",
         "jpg": "gallery-avarebele-stage-700.jpg",
+        "avif_kb": 52.3,
         "webp_kb": 85.4,
         "jpg_kb": 107.6
       },
       {
         "width": 1000,
         "height": 1250,
+        "avif": "gallery-avarebele-stage-1000.avif",
         "webp": "gallery-avarebele-stage-1000.webp",
         "jpg": "gallery-avarebele-stage-1000.jpg",
+        "avif_kb": 90.1,
         "webp_kb": 149.3,
         "jpg_kb": 195.5
       }
@@ -1014,41 +1221,44 @@
     ]
   },
   {
-    "name": "gallery-live",
-    "width": 1000,
-    "height": 1250,
+    "name": "gallery-community-celebration",
+    "width": 720,
+    "height": 600,
     "variants": [
       {
-        "width": 400,
-        "height": 500,
-        "webp": "gallery-live-400.webp",
-        "jpg": "gallery-live-400.jpg",
-        "webp_kb": 40.9,
-        "jpg_kb": 48.4
+        "width": 360,
+        "height": 300,
+        "avif": "gallery-community-celebration-360.avif",
+        "webp": "gallery-community-celebration-360.webp",
+        "jpg": "gallery-community-celebration-360.jpg",
+        "avif_kb": 17.3,
+        "webp_kb": 29.8,
+        "jpg_kb": 32.2
       },
       {
-        "width": 700,
-        "height": 875,
-        "webp": "gallery-live-700.webp",
-        "jpg": "gallery-live-700.jpg",
-        "webp_kb": 103.4,
-        "jpg_kb": 130.7
+        "width": 540,
+        "height": 450,
+        "avif": "gallery-community-celebration-540.avif",
+        "webp": "gallery-community-celebration-540.webp",
+        "jpg": "gallery-community-celebration-540.jpg",
+        "avif_kb": 30.0,
+        "webp_kb": 52.8,
+        "jpg_kb": 60.6
       },
       {
-        "width": 1000,
-        "height": 1250,
-        "webp": "gallery-live-1000.webp",
-        "jpg": "gallery-live-1000.jpg",
-        "webp_kb": 170.4,
-        "jpg_kb": 227.9
+        "width": 720,
+        "height": 600,
+        "avif": "gallery-community-celebration-720.avif",
+        "webp": "gallery-community-celebration-720.webp",
+        "jpg": "gallery-community-celebration-720.jpg",
+        "avif_kb": 44.6,
+        "webp_kb": 71.2,
+        "jpg_kb": 82.9
       }
     ],
-    "source": "photos/20231231_214612.jpg.jpeg",
-    "aspect": "4:5",
-    "focus": [
-      0.5,
-      0.4
-    ]
+    "source": "photos/community-celebration.jpg.jpeg",
+    "aspect": "natural",
+    "focus": null
   },
   {
     "name": "gallery-live-portrait",
@@ -1058,24 +1268,30 @@
       {
         "width": 400,
         "height": 345,
+        "avif": "gallery-live-portrait-400.avif",
         "webp": "gallery-live-portrait-400.webp",
         "jpg": "gallery-live-portrait-400.jpg",
+        "avif_kb": 11.1,
         "webp_kb": 16.2,
         "jpg_kb": 23.2
       },
       {
         "width": 700,
         "height": 604,
+        "avif": "gallery-live-portrait-700.avif",
         "webp": "gallery-live-portrait-700.webp",
         "jpg": "gallery-live-portrait-700.jpg",
+        "avif_kb": 24.7,
         "webp_kb": 31.6,
         "jpg_kb": 53.7
       },
       {
         "width": 989,
         "height": 853,
+        "avif": "gallery-live-portrait-989.avif",
         "webp": "gallery-live-portrait-989.webp",
         "jpg": "gallery-live-portrait-989.jpg",
+        "avif_kb": 39.1,
         "webp_kb": 48.7,
         "jpg_kb": 59.5
       }
@@ -1092,24 +1308,30 @@
       {
         "width": 400,
         "height": 259,
+        "avif": "gallery-chittara-400.avif",
         "webp": "gallery-chittara-400.webp",
         "jpg": "gallery-chittara-400.jpg",
+        "avif_kb": 12.4,
         "webp_kb": 22.3,
         "jpg_kb": 26.3
       },
       {
         "width": 700,
         "height": 453,
+        "avif": "gallery-chittara-700.avif",
         "webp": "gallery-chittara-700.webp",
         "jpg": "gallery-chittara-700.jpg",
+        "avif_kb": 31.6,
         "webp_kb": 54.4,
         "jpg_kb": 67.0
       },
       {
         "width": 1000,
         "height": 647,
+        "avif": "gallery-chittara-1000.avif",
         "webp": "gallery-chittara-1000.webp",
         "jpg": "gallery-chittara-1000.jpg",
+        "avif_kb": 56.5,
         "webp_kb": 93.7,
         "jpg_kb": 123.8
       }
@@ -1126,24 +1348,30 @@
       {
         "width": 400,
         "height": 400,
+        "avif": "gallery-cultural-400.avif",
         "webp": "gallery-cultural-400.webp",
         "jpg": "gallery-cultural-400.jpg",
+        "avif_kb": 12.3,
         "webp_kb": 19.7,
         "jpg_kb": 27.7
       },
       {
         "width": 700,
         "height": 700,
+        "avif": "gallery-cultural-700.avif",
         "webp": "gallery-cultural-700.webp",
         "jpg": "gallery-cultural-700.jpg",
+        "avif_kb": 30.5,
         "webp_kb": 49.8,
         "jpg_kb": 73.1
       },
       {
         "width": 1000,
         "height": 1000,
+        "avif": "gallery-cultural-1000.avif",
         "webp": "gallery-cultural-1000.webp",
         "jpg": "gallery-cultural-1000.jpg",
+        "avif_kb": 56.6,
         "webp_kb": 106.1,
         "jpg_kb": 142.9
       }
@@ -1160,24 +1388,30 @@
       {
         "width": 400,
         "height": 500,
+        "avif": "gallery-traditional-ceremony-400.avif",
         "webp": "gallery-traditional-ceremony-400.webp",
         "jpg": "gallery-traditional-ceremony-400.jpg",
+        "avif_kb": 35.2,
         "webp_kb": 57.7,
         "jpg_kb": 60.1
       },
       {
         "width": 700,
         "height": 875,
+        "avif": "gallery-traditional-ceremony-700.avif",
         "webp": "gallery-traditional-ceremony-700.webp",
         "jpg": "gallery-traditional-ceremony-700.jpg",
+        "avif_kb": 100.5,
         "webp_kb": 163.0,
         "jpg_kb": 175.2
       },
       {
         "width": 1000,
         "height": 1250,
+        "avif": "gallery-traditional-ceremony-1000.avif",
         "webp": "gallery-traditional-ceremony-1000.webp",
         "jpg": "gallery-traditional-ceremony-1000.jpg",
+        "avif_kb": 187.0,
         "webp_kb": 308.3,
         "jpg_kb": 336.0
       }
@@ -1197,24 +1431,30 @@
       {
         "width": 400,
         "height": 500,
+        "avif": "gallery-festival-stage-400.avif",
         "webp": "gallery-festival-stage-400.webp",
         "jpg": "gallery-festival-stage-400.jpg",
+        "avif_kb": 25.4,
         "webp_kb": 41.4,
         "jpg_kb": 47.2
       },
       {
         "width": 700,
         "height": 875,
+        "avif": "gallery-festival-stage-700.avif",
         "webp": "gallery-festival-stage-700.webp",
         "jpg": "gallery-festival-stage-700.jpg",
+        "avif_kb": 64.4,
         "webp_kb": 109.5,
         "jpg_kb": 129.7
       },
       {
         "width": 1000,
         "height": 1250,
+        "avif": "gallery-festival-stage-1000.avif",
         "webp": "gallery-festival-stage-1000.webp",
         "jpg": "gallery-festival-stage-1000.jpg",
+        "avif_kb": 108.7,
         "webp_kb": 192.0,
         "jpg_kb": 245.7
       }
@@ -1227,41 +1467,44 @@
     ]
   },
   {
-    "name": "gallery-crowd-energy",
-    "width": 1000,
-    "height": 1250,
+    "name": "gallery-celebrity-duo",
+    "width": 1280,
+    "height": 1600,
     "variants": [
       {
         "width": 400,
         "height": 500,
-        "webp": "gallery-crowd-energy-400.webp",
-        "jpg": "gallery-crowd-energy-400.jpg",
-        "webp_kb": 39.6,
-        "jpg_kb": 46.9
+        "avif": "gallery-celebrity-duo-400.avif",
+        "webp": "gallery-celebrity-duo-400.webp",
+        "jpg": "gallery-celebrity-duo-400.jpg",
+        "avif_kb": 27.6,
+        "webp_kb": 49.9,
+        "jpg_kb": 54.3
       },
       {
         "width": 700,
         "height": 875,
-        "webp": "gallery-crowd-energy-700.webp",
-        "jpg": "gallery-crowd-energy-700.jpg",
-        "webp_kb": 97.6,
-        "jpg_kb": 122.2
+        "avif": "gallery-celebrity-duo-700.avif",
+        "webp": "gallery-celebrity-duo-700.webp",
+        "jpg": "gallery-celebrity-duo-700.jpg",
+        "avif_kb": 73.2,
+        "webp_kb": 130.5,
+        "jpg_kb": 147.1
       },
       {
         "width": 1000,
         "height": 1250,
-        "webp": "gallery-crowd-energy-1000.webp",
-        "jpg": "gallery-crowd-energy-1000.jpg",
-        "webp_kb": 165.8,
-        "jpg_kb": 216.0
+        "avif": "gallery-celebrity-duo-1000.avif",
+        "webp": "gallery-celebrity-duo-1000.webp",
+        "jpg": "gallery-celebrity-duo-1000.jpg",
+        "avif_kb": 127.2,
+        "webp_kb": 225.2,
+        "jpg_kb": 265.5
       }
     ],
-    "source": "photos/20231231_214656.jpg.jpeg",
-    "aspect": "4:5",
-    "focus": [
-      0.5,
-      0.4
-    ]
+    "source": "photos/celebrity-duo.jpg.jpeg",
+    "aspect": "natural",
+    "focus": null
   },
   {
     "name": "gallery-family",
@@ -1271,24 +1514,30 @@
       {
         "width": 400,
         "height": 500,
+        "avif": "gallery-family-400.avif",
         "webp": "gallery-family-400.webp",
         "jpg": "gallery-family-400.jpg",
+        "avif_kb": 19.5,
         "webp_kb": 30.5,
         "jpg_kb": 39.0
       },
       {
         "width": 700,
         "height": 875,
+        "avif": "gallery-family-700.avif",
         "webp": "gallery-family-700.webp",
         "jpg": "gallery-family-700.jpg",
+        "avif_kb": 45.0,
         "webp_kb": 69.9,
         "jpg_kb": 98.0
       },
       {
         "width": 1000,
         "height": 1250,
+        "avif": "gallery-family-1000.avif",
         "webp": "gallery-family-1000.webp",
         "jpg": "gallery-family-1000.jpg",
+        "avif_kb": 75.3,
         "webp_kb": 114.4,
         "jpg_kb": 174.0
       }
@@ -1308,24 +1557,30 @@
       {
         "width": 480,
         "height": 600,
+        "avif": "award-solo-480.avif",
         "webp": "award-solo-480.webp",
         "jpg": "award-solo-480.jpg",
+        "avif_kb": 32.8,
         "webp_kb": 57.1,
         "jpg_kb": 66.2
       },
       {
         "width": 800,
         "height": 1000,
+        "avif": "award-solo-800.avif",
         "webp": "award-solo-800.webp",
         "jpg": "award-solo-800.jpg",
+        "avif_kb": 85.0,
         "webp_kb": 147.7,
         "jpg_kb": 170.8
       },
       {
         "width": 1200,
         "height": 1500,
+        "avif": "award-solo-1200.avif",
         "webp": "award-solo-1200.webp",
         "jpg": "award-solo-1200.jpg",
+        "avif_kb": 174.0,
         "webp_kb": 302.3,
         "jpg_kb": 359.3
       }
@@ -1345,24 +1600,30 @@
       {
         "width": 600,
         "height": 388,
+        "avif": "chittara-feature-600.avif",
         "webp": "chittara-feature-600.webp",
         "jpg": "chittara-feature-600.jpg",
+        "avif_kb": 24.0,
         "webp_kb": 43.0,
         "jpg_kb": 52.1
       },
       {
         "width": 1000,
         "height": 647,
+        "avif": "chittara-feature-1000.avif",
         "webp": "chittara-feature-1000.webp",
         "jpg": "chittara-feature-1000.jpg",
+        "avif_kb": 56.5,
         "webp_kb": 93.7,
         "jpg_kb": 123.8
       },
       {
         "width": 1275,
         "height": 825,
+        "avif": "chittara-feature-1275.avif",
         "webp": "chittara-feature-1275.webp",
         "jpg": "chittara-feature-1275.jpg",
+        "avif_kb": 82.4,
         "webp_kb": 133.7,
         "jpg_kb": 174.9
       }
@@ -1379,24 +1640,30 @@
       {
         "width": 480,
         "height": 600,
+        "avif": "avarebele-feature-480.avif",
         "webp": "avarebele-feature-480.webp",
         "jpg": "avarebele-feature-480.jpg",
+        "avif_kb": 26.8,
         "webp_kb": 44.0,
         "jpg_kb": 58.5
       },
       {
         "width": 800,
         "height": 1000,
+        "avif": "avarebele-feature-800.avif",
         "webp": "avarebele-feature-800.webp",
         "jpg": "avarebele-feature-800.jpg",
+        "avif_kb": 57.9,
         "webp_kb": 101.9,
         "jpg_kb": 137.3
       },
       {
         "width": 1200,
         "height": 1500,
+        "avif": "avarebele-feature-1200.avif",
         "webp": "avarebele-feature-1200.webp",
         "jpg": "avarebele-feature-1200.jpg",
+        "avif_kb": 115.2,
         "webp_kb": 192.9,
         "jpg_kb": 275.2
       }
@@ -1416,24 +1683,30 @@
       {
         "width": 400,
         "height": 300,
+        "avif": "tv-colors-400.avif",
         "webp": "tv-colors-400.webp",
         "jpg": "tv-colors-400.jpg",
+        "avif_kb": 11.2,
         "webp_kb": 19.6,
         "jpg_kb": 25.8
       },
       {
         "width": 640,
         "height": 480,
+        "avif": "tv-colors-640.avif",
         "webp": "tv-colors-640.webp",
         "jpg": "tv-colors-640.jpg",
+        "avif_kb": 18.6,
         "webp_kb": 32.4,
         "jpg_kb": 48.7
       },
       {
         "width": 744,
         "height": 558,
+        "avif": "tv-colors-744.avif",
         "webp": "tv-colors-744.webp",
         "jpg": "tv-colors-744.jpg",
+        "avif_kb": 22.1,
         "webp_kb": 39.0,
         "jpg_kb": 60.5
       }
@@ -1453,24 +1726,30 @@
       {
         "width": 320,
         "height": 240,
+        "avif": "tv-colors-2-320.avif",
         "webp": "tv-colors-2-320.webp",
         "jpg": "tv-colors-2-320.jpg",
+        "avif_kb": 7.0,
         "webp_kb": 11.6,
         "jpg_kb": 16.1
       },
       {
         "width": 480,
         "height": 360,
+        "avif": "tv-colors-2-480.avif",
         "webp": "tv-colors-2-480.webp",
         "jpg": "tv-colors-2-480.jpg",
+        "avif_kb": 11.7,
         "webp_kb": 19.0,
         "jpg_kb": 28.4
       },
       {
         "width": 575,
         "height": 431,
+        "avif": "tv-colors-2-575.avif",
         "webp": "tv-colors-2-575.webp",
         "jpg": "tv-colors-2-575.jpg",
+        "avif_kb": 14.3,
         "webp_kb": 23.4,
         "jpg_kb": 36.5
       }
@@ -1490,24 +1769,30 @@
       {
         "width": 400,
         "height": 300,
+        "avif": "tv-zee-400.avif",
         "webp": "tv-zee-400.webp",
         "jpg": "tv-zee-400.jpg",
+        "avif_kb": 6.0,
         "webp_kb": 7.8,
         "jpg_kb": 13.7
       },
       {
         "width": 640,
         "height": 480,
+        "avif": "tv-zee-640.avif",
         "webp": "tv-zee-640.webp",
         "jpg": "tv-zee-640.jpg",
+        "avif_kb": 10.3,
         "webp_kb": 14.0,
         "jpg_kb": 27.0
       },
       {
         "width": 960,
         "height": 720,
+        "avif": "tv-zee-960.avif",
         "webp": "tv-zee-960.webp",
         "jpg": "tv-zee-960.jpg",
+        "avif_kb": 17.6,
         "webp_kb": 24.2,
         "jpg_kb": 52.8
       }
@@ -1527,24 +1812,30 @@
       {
         "width": 400,
         "height": 300,
+        "avif": "tv-bengaluru-400.avif",
         "webp": "tv-bengaluru-400.webp",
         "jpg": "tv-bengaluru-400.jpg",
+        "avif_kb": 11.9,
         "webp_kb": 18.9,
         "jpg_kb": 25.4
       },
       {
         "width": 640,
         "height": 480,
+        "avif": "tv-bengaluru-640.avif",
         "webp": "tv-bengaluru-640.webp",
         "jpg": "tv-bengaluru-640.jpg",
+        "avif_kb": 19.6,
         "webp_kb": 30.2,
         "jpg_kb": 47.2
       },
       {
         "width": 920,
         "height": 690,
+        "avif": "tv-bengaluru-920.avif",
         "webp": "tv-bengaluru-920.webp",
         "jpg": "tv-bengaluru-920.jpg",
+        "avif_kb": 29.1,
         "webp_kb": 45.0,
         "jpg_kb": 78.0
       }
@@ -1564,24 +1855,30 @@
       {
         "width": 320,
         "height": 320,
+        "avif": "insta-1-320.avif",
         "webp": "insta-1-320.webp",
         "jpg": "insta-1-320.jpg",
+        "avif_kb": 8.5,
         "webp_kb": 14.4,
         "jpg_kb": 19.3
       },
       {
         "width": 480,
         "height": 480,
+        "avif": "insta-1-480.avif",
         "webp": "insta-1-480.webp",
         "jpg": "insta-1-480.jpg",
+        "avif_kb": 16.2,
         "webp_kb": 26.2,
         "jpg_kb": 37.6
       },
       {
         "width": 640,
         "height": 640,
+        "avif": "insta-1-640.avif",
         "webp": "insta-1-640.webp",
         "jpg": "insta-1-640.jpg",
+        "avif_kb": 26.3,
         "webp_kb": 42.1,
         "jpg_kb": 61.8
       }
@@ -1601,24 +1898,30 @@
       {
         "width": 320,
         "height": 320,
+        "avif": "insta-2-320.avif",
         "webp": "insta-2-320.webp",
         "jpg": "insta-2-320.jpg",
+        "avif_kb": 9.1,
         "webp_kb": 13.0,
         "jpg_kb": 18.0
       },
       {
         "width": 480,
         "height": 480,
+        "avif": "insta-2-480.avif",
         "webp": "insta-2-480.webp",
         "jpg": "insta-2-480.jpg",
+        "avif_kb": 16.0,
         "webp_kb": 21.4,
         "jpg_kb": 33.7
       },
       {
         "width": 640,
         "height": 640,
+        "avif": "insta-2-640.avif",
         "webp": "insta-2-640.webp",
         "jpg": "insta-2-640.jpg",
+        "avif_kb": 23.7,
         "webp_kb": 30.4,
         "jpg_kb": 51.4
       }
@@ -1638,24 +1941,30 @@
       {
         "width": 320,
         "height": 320,
+        "avif": "insta-3-320.avif",
         "webp": "insta-3-320.webp",
         "jpg": "insta-3-320.jpg",
+        "avif_kb": 10.0,
         "webp_kb": 10.9,
         "jpg_kb": 15.8
       },
       {
         "width": 480,
         "height": 480,
+        "avif": "insta-3-480.avif",
         "webp": "insta-3-480.webp",
         "jpg": "insta-3-480.jpg",
+        "avif_kb": 18.1,
         "webp_kb": 24.8,
         "jpg_kb": 34.5
       },
       {
         "width": 640,
         "height": 640,
+        "avif": "insta-3-640.avif",
         "webp": "insta-3-640.webp",
         "jpg": "insta-3-640.jpg",
+        "avif_kb": 30.3,
         "webp_kb": 62.6,
         "jpg_kb": 69.0
       }
@@ -1675,24 +1984,30 @@
       {
         "width": 320,
         "height": 320,
+        "avif": "insta-4-320.avif",
         "webp": "insta-4-320.webp",
         "jpg": "insta-4-320.jpg",
+        "avif_kb": 16.2,
         "webp_kb": 26.8,
         "jpg_kb": 28.7
       },
       {
         "width": 480,
         "height": 480,
+        "avif": "insta-4-480.avif",
         "webp": "insta-4-480.webp",
         "jpg": "insta-4-480.jpg",
+        "avif_kb": 31.2,
         "webp_kb": 51.5,
         "jpg_kb": 57.0
       },
       {
         "width": 640,
         "height": 640,
+        "avif": "insta-4-640.avif",
         "webp": "insta-4-640.webp",
         "jpg": "insta-4-640.jpg",
+        "avif_kb": 51.1,
         "webp_kb": 87.9,
         "jpg_kb": 98.2
       }
@@ -1712,24 +2027,30 @@
       {
         "width": 320,
         "height": 320,
+        "avif": "insta-5-320.avif",
         "webp": "insta-5-320.webp",
         "jpg": "insta-5-320.jpg",
+        "avif_kb": 8.6,
         "webp_kb": 12.8,
         "jpg_kb": 17.4
       },
       {
         "width": 480,
         "height": 480,
+        "avif": "insta-5-480.avif",
         "webp": "insta-5-480.webp",
         "jpg": "insta-5-480.jpg",
+        "avif_kb": 17.4,
         "webp_kb": 26.9,
         "jpg_kb": 36.4
       },
       {
         "width": 640,
         "height": 640,
+        "avif": "insta-5-640.avif",
         "webp": "insta-5-640.webp",
         "jpg": "insta-5-640.jpg",
+        "avif_kb": 30.1,
         "webp_kb": 47.6,
         "jpg_kb": 62.8
       }
@@ -1749,24 +2070,30 @@
       {
         "width": 320,
         "height": 320,
+        "avif": "insta-6-320.avif",
         "webp": "insta-6-320.webp",
         "jpg": "insta-6-320.jpg",
+        "avif_kb": 12.9,
         "webp_kb": 23.3,
         "jpg_kb": 26.4
       },
       {
         "width": 480,
         "height": 480,
+        "avif": "insta-6-480.avif",
         "webp": "insta-6-480.webp",
         "jpg": "insta-6-480.jpg",
+        "avif_kb": 22.2,
         "webp_kb": 39.0,
         "jpg_kb": 49.1
       },
       {
         "width": 640,
         "height": 640,
+        "avif": "insta-6-640.avif",
         "webp": "insta-6-640.webp",
         "jpg": "insta-6-640.jpg",
+        "avif_kb": 31.9,
         "webp_kb": 56.1,
         "jpg_kb": 75.0
       }

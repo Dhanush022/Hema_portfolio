@@ -30,7 +30,7 @@ Only the source photos referenced below are kept in `photos/`. Unused originals 
 | Festival energy | Festivals | `gallery-festival-cheer` | `photos/IMG-20231227-WA0007.jpg.jpeg` |
 | Global Pride Award 2023 | Press | `gallery-award-group` | `photos/DSC_6188.JPG.jpeg` |
 | Birthday celebration | Private | `gallery-birthday` | `photos/IMG-20231018-WA0028.jpg.jpeg` |
-| Annual day, full house | Corporate | `gallery-corporate-annual` | `photos/20230702_213626.jpg.jpeg` |
+| Celebrity night | Live | `gallery-celebrity-night` | `photos/celebrity-night-group.jpg.jpeg` |
 | Bringing guests into the moment | Corporate | `gallery-stage-interview` | `photos/IMG-20231028-WA0014.jpg.jpeg` |
 | Conference hosting | Corporate | `gallery-conference` | `photos/20230922_203418.jpg.jpeg` |
 | A milestone anniversary | Corporate | `gallery-anniversary` | `photos/20231022_193317.jpg.jpeg` |
@@ -46,14 +46,15 @@ Only the source photos referenced below are kept in `photos/`. Unused originals 
 | Avarebele Mela 2024 | Festivals | `gallery-avarebele` | `photos/IMG20240218201419.jpg.jpeg` |
 | On the festival stage | Festivals | `gallery-festival-portrait` | `photos/IMG-20231227-WA0003.jpg.jpeg` |
 | Avarebele Mela, on stage | Festivals | `gallery-avarebele-stage` | `photos/20240105_103551.jpg.jpeg` |
-| New Year’s Eve live | Live | `gallery-live` | `photos/20231231_214612.jpg.jpeg` |
+| With a special guest | Festivals | `gallery-celebrity-stage` | `photos/celebrity-stage-guest.jpg.jpeg` |
 | In the moment | Live | `gallery-live-portrait` | `photos/IMG-20231018-WA0033.jpg.jpeg` |
 | Chittara Magazine, 2023 | Press | `gallery-chittara` | `photos/IMG-20231018-WA0030.jpg.jpeg` |
 | Cultural celebrations | Festivals | `gallery-cultural` | `photos/IMG_20230314_114652_119.jpg.jpeg` |
 | Traditional family ceremony | Private | `gallery-traditional-ceremony` | `photos/20240215_132954.jpg.jpeg` |
 | Festival main stage | Festivals | `gallery-festival-stage` | `photos/20231020_201945.jpg.jpeg` |
-| Crowd energy | Live | `gallery-crowd-energy` | `photos/20231231_214656.jpg.jpeg` |
+| With a celebrity guest | Weddings | `gallery-celebrity-duo` | `photos/celebrity-duo.jpg.jpeg` |
 | Family celebration | Private | `gallery-family` | `photos/20240121_172531.jpg.jpeg` |
+| Community celebration | Festivals | `gallery-community-celebration` | `photos/community-celebration.jpg.jpeg` |
 
 Note: `gallery-reception` is cropped 4:5 with focus 50% / 5% because the source is a tall vertical frame and a centred crop cut the head.
 
@@ -98,7 +99,7 @@ The Avarebele feature photograph shows Hema with a Karnataka MLA. The MLA’s na
 ## Excluded
 
 - Blurry, duplicate, personal and low-resolution frames not used on the site were removed.
-- Only the 41 source photos referenced in `scripts/optimize_images.py` remain in `photos/`.
+- Only the 42 source photos referenced in `scripts/optimize_images.py` remain in `photos/`.
 
 ## Swapping photos
 

@@ -4,7 +4,7 @@ Optimise the portfolio photography for the web.
 - Reads the original photos from photos/ and writes web variants to assets/img/.
 - Applies EXIF rotation (many phone photos are stored sideways).
 - Crops portraits/cards to a consistent aspect ratio around a chosen focal point.
-- Produces responsive WebP + JPEG sizes.
+- Produces responsive AVIF + WebP + JPEG sizes.
 - Generates the social share image, favicons and app icons.
 - Writes assets/img/manifest.json with the final dimensions.
 
@@ -27,6 +27,8 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 WEBP_QUALITY = 80
 JPEG_QUALITY = 80
+AVIF_QUALITY = 55
+AVIF_SPEED = 4
 
 # Optional per-image pre-crops, as fractions of the EXIF-rotated source:
 # (left, top, right, bottom). Used to remove baked-in black bars.
@@ -38,6 +40,10 @@ PRECROPS = {
     "tv-colors-2": (0.1102, 0.0917, 0.5594, 0.6903),
     # Remove the appointment phone-number banner below the channel branding.
     "tv-bengaluru": (0.1111, 0.0, 0.9630, 0.8042),
+    # Remove the "Shot on OnePlus" watermark from the bottom of the stage photo.
+    "gallery-celebrity-stage": (0.0, 0.0, 1.0, 0.92),
+    # Trim the story screenshot's brown bands and "Blessed" overlay, keeping the stage.
+    "gallery-community-celebration": (0.0, 0.28125, 1.0, 0.75),
 }
 
 # name, source, aspect (w, h) or None for natural, focal point, widths
@@ -59,7 +65,8 @@ ITEMS = [
     ("gallery-festival-cheer", "IMG-20231227-WA0007.jpg.jpeg", None, None, [400, 700, 1000]),
     ("gallery-award-group", "DSC_6188.JPG.jpeg", None, None, [400, 700, 1000]),
     ("gallery-birthday", "IMG-20231018-WA0028.jpg.jpeg", None, None, [400, 700, 1000]),
-    ("gallery-corporate-annual", "20230702_213626.jpg.jpeg", (4, 5), (0.5, 0.35), [400, 700, 1000]),
+    ("gallery-celebrity-night", "celebrity-night-group.jpg.jpeg", None, None, [400, 700, 1000]),
+    ("gallery-celebrity-stage", "celebrity-stage-guest.jpg.jpeg", None, None, [400, 700, 1000]),
     ("gallery-stage-interview", "IMG-20231028-WA0014.jpg.jpeg", None, None, [400, 700, 1000]),
     ("gallery-conference", "20230922_203418.jpg.jpeg", (4, 5), (0.5, 0.40), [400, 700, 1000]),
     ("gallery-anniversary", "20231022_193317.jpg.jpeg", (4, 5), (0.5, 0.40), [400, 700, 1000]),
@@ -75,13 +82,13 @@ ITEMS = [
     ("gallery-avarebele", "IMG20240218201419.jpg.jpeg", (4, 5), (0.5, 0.30), [400, 700, 1000]),
     ("gallery-festival-portrait", "IMG-20231227-WA0003.jpg.jpeg", None, None, [400, 700, 1000]),
     ("gallery-avarebele-stage", "20240105_103551.jpg.jpeg", (4, 5), (0.5, 0.40), [400, 700, 1000]),
-    ("gallery-live", "20231231_214612.jpg.jpeg", (4, 5), (0.5, 0.40), [400, 700, 1000]),
+    ("gallery-community-celebration", "community-celebration.jpg.jpeg", None, None, [360, 540, 720]),
     ("gallery-live-portrait", "IMG-20231018-WA0033.jpg.jpeg", None, None, [400, 700, 1000]),
     ("gallery-chittara", "IMG-20231018-WA0030.jpg.jpeg", None, None, [400, 700, 1000]),
     ("gallery-cultural", "IMG_20230314_114652_119.jpg.jpeg", None, None, [400, 700, 1000]),
     ("gallery-traditional-ceremony", "20240215_132954.jpg.jpeg", (4, 5), (0.5, 0.40), [400, 700, 1000]),
     ("gallery-festival-stage", "20231020_201945.jpg.jpeg", (4, 5), (0.5, 0.40), [400, 700, 1000]),
-    ("gallery-crowd-energy", "20231231_214656.jpg.jpeg", (4, 5), (0.5, 0.40), [400, 700, 1000]),
+    ("gallery-celebrity-duo", "celebrity-duo.jpg.jpeg", None, None, [400, 700, 1000]),
     ("gallery-family", "20240121_172531.jpg.jpeg", (4, 5), (0.5, 0.40), [400, 700, 1000]),
 
     # Milestones / press / screen
@@ -123,15 +130,19 @@ def save_variants(im: Image.Image, name: str, widths: list[int]) -> dict:
     for w in actual_widths:
         h = round(im.height * (w / im.width))
         variant = im.resize((w, h), Image.LANCZOS)
+        avif_path = OUT / f"{name}-{w}.avif"
         webp_path = OUT / f"{name}-{w}.webp"
         jpg_path = OUT / f"{name}-{w}.jpg"
+        variant.save(avif_path, "AVIF", quality=AVIF_QUALITY, speed=AVIF_SPEED)
         variant.save(webp_path, "WEBP", quality=WEBP_QUALITY, method=4)
         variant.save(jpg_path, "JPEG", quality=JPEG_QUALITY, optimize=True, progressive=True)
         outputs.append({
             "width": w,
             "height": h,
+            "avif": avif_path.name,
             "webp": webp_path.name,
             "jpg": jpg_path.name,
+            "avif_kb": round(avif_path.stat().st_size / 1024, 1),
             "webp_kb": round(webp_path.stat().st_size / 1024, 1),
             "jpg_kb": round(jpg_path.stat().st_size / 1024, 1),
         })
@@ -176,7 +187,7 @@ def process_items() -> list[dict]:
         meta["focus"] = focus
         manifest.append(meta)
         largest = meta["variants"][-1]
-        print(f"{name:26s} {largest['width']}x{largest['height']:<5}  webp {largest['webp_kb']:6.1f} KB  jpg {largest['jpg_kb']:6.1f} KB")
+        print(f"{name:26s} {largest['width']}x{largest['height']:<5}  avif {largest['avif_kb']:6.1f} KB  webp {largest['webp_kb']:6.1f} KB  jpg {largest['jpg_kb']:6.1f} KB")
     return manifest
 
 

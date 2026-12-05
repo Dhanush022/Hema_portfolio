@@ -1,8 +1,8 @@
 # Source photographs
 
-This folder holds the **41 original photographs** used to build the website. It is the only place the image pipeline reads from.
+This folder holds the **42 original photographs** used to build the website. It is the only place the image pipeline reads from.
 
-- `scripts/optimize_images.py` reads these files and writes responsive WebP/JPEG derivatives to `assets/img/`.
+- `scripts/optimize_images.py` reads these files and writes responsive AVIF/WebP/JPEG derivatives to `assets/img/`.
 - `PHOTO-MAP.md` in the project root maps every source photo to its website use.
 - Unused, duplicate, personal and blurry photos were removed from the project to keep the repository clean.
 
