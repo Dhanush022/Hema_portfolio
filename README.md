@@ -23,7 +23,7 @@ You can also double-click `index.html`, though a local server is closer to real 
 ## What is included
 
 - **Hero** with portrait, positioning line, WhatsApp CTA and award card.
-- **Credibility strip** — 7+ years, 200+ events, Kannada &amp; English, 2023 award.
+- **Credibility strip** — 6+ years, 1000+ events, Kannada &amp; English, 2023 award.
 - **About Hema** — story, hosting style, quote and quick facts.
 - **What she hosts** — six photographic categories, the full 14-event list and a mobile scroll-driven carousel.
 - **Milestones & press** — Global Pride Award 2023, Chittara Magazine 2023, Avarebele Mela 2024, Colors Kannada and Zee Kannada serials, plus In Bengaluru anchoring.
@@ -76,7 +76,7 @@ hema_porfolio/
 | Role | Event host & emcee |
 | Base | Bengaluru, Karnataka |
 | Travel | Across India |
-| Experience | 7 years, 200+ events |
+| Experience | 6+ years, 1000+ events |
 | Languages | Kannada and English (Kannada strongest) |
 | Award | **Global Pride Award 2023 — Prominent Emcee of the Year** |
 | Notable event | **Avarebele Mela 2024**, Basaweshwarnagar, Bengaluru |
